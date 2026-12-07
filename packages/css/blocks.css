@@ -34,6 +34,13 @@
   box-decoration-break: clone;
 }
 
+/* ---- Mark ink: underline and circle (the svg sits inside the span) ----
+   <span class="kl-mark-ink kl-mark-ink--underline">word<svg viewBox="0 0 100 10" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M1 6 C20 3 45 8 70 5 C82 4 92 6 99 4"/></svg></span> */
+.kl-mark-ink { position: relative; display: inline-block; white-space: nowrap; }
+.kl-mark-ink > svg { position: absolute; overflow: visible; fill: none; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.kl-mark-ink--underline > svg { left: -2%; width: 104%; bottom: -0.32em; height: 0.32em; stroke: var(--kl-accent); stroke-width: 3; }
+.kl-mark-ink--circle > svg { left: -12%; top: -18%; width: 124%; height: 136%; stroke: var(--kl-annotate); stroke-width: 2.5; }
+
 /* ---- Note (handwritten annotation) ---- */
 .kl-note {
   display: inline-flex;

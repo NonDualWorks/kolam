@@ -31,6 +31,10 @@ Slides use slidev-theme-kolam. Follow node_modules/slidev-theme-kolam/AUTHORING.
 - `INDEX.md`: everything on one page, with mnemonics (OWL: Open, Wander, Land) and ready prompts
 - `layouts/`: cover, section, end · default, concept, compare, figure, figure-note · statement, turn, punch
 - `components/`: KlMark, KlNote, KlBadge, KlKicker, KlPunchline, KlSketchBox, KlFigure, KlOrnament, KlMeta
+- `slide-top.vue`: draws the corner ornaments on every slide from the `ornaments` header
+- `setup/preparser.ts`: turns the `marks` header into highlights, underlines and circles
+- `skills/ad/`: the AD skill (assistant director): interview → outline → slide picker → wrap
+- `bin/`: `kolam-timing` (speaking time from notes) and `kolam-skill` (installs the AD skill into a talk repo)
 - `styles/`: fonts (bundled), base slide styles, slide-only blocks
 - `setup/shiki.ts`: Everforest code highlighting, light and dark
 - `uno.config.ts`: utilities mapped to kolam tokens

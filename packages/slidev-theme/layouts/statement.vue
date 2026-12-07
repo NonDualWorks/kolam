@@ -6,7 +6,6 @@ withDefaults(defineProps<{
   badge?: string
   note?: string
   noteArrow?: 'up' | 'down' | 'left' | 'right' | 'none'
-  ornament?: string
 }>(), { noteArrow: 'up' })
 </script>
 
@@ -17,7 +16,6 @@ withDefaults(defineProps<{
       <div class="kl-statement-text"><slot /></div>
       <div v-if="note" class="kl-statement-note"><KlNote :arrow="noteArrow">{{ note }}</KlNote></div>
     </div>
-    <KlOrnament v-if="ornament" :name="ornament" :size="120" />
   </div>
 </template>
 

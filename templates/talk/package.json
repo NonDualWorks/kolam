@@ -5,7 +5,9 @@
   "scripts": {
     "dev": "slidev",
     "build": "slidev build",
-    "export": "slidev export"
+    "export": "slidev export",
+    "postinstall": "kolam-skill",
+    "timing": "kolam-timing slides.md"
   },
   "dependencies": {
     "@slidev/cli": "^53.2.1",

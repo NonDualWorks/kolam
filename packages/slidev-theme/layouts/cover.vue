@@ -1,13 +1,12 @@
 <script setup lang="ts">
 // Opening slide. Markdown body: an h1 title and an optional line of subtitle.
-withDefaults(defineProps<{
+defineProps<{
   kicker?: string
   badge?: string
   author?: string
   event?: string
   date?: string
-  ornament?: string
-}>(), { ornament: 'sprout' })
+}>()
 </script>
 
 <template>
@@ -19,7 +18,6 @@ withDefaults(defineProps<{
       <span v-if="event">{{ event }}</span>
       <span v-if="date">{{ date }}</span>
     </div>
-    <KlOrnament :name="ornament" :size="150" />
   </div>
 </template>
 

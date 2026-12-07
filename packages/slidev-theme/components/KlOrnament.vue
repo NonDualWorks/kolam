@@ -1,15 +1,17 @@
 <script setup lang="ts">
-// The per-talk motif. Use a built-in name, an image path, or your own SVG in the slot.
-// Built-ins: 'sprout', 'seedling', 'none'. Anything else is treated as an image path.
+// An ornament drawing: a built-in ('sprout', 'seedling'), an image path, or your own SVG in the slot.
+// Usually you don't place this yourself: set `ornaments` in a slide's frontmatter and the corners are drawn for you.
+// Use it directly only to put a motif somewhere other than a corner; `inline` makes it fill its parent.
 withDefaults(defineProps<{
   name?: string
-  position?: 'bottom-right' | 'top-right' | 'bottom-left'
+  position?: 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right'
   size?: number
-}>(), { name: 'sprout', position: 'bottom-right', size: 140 })
+  inline?: boolean
+}>(), { name: 'sprout', position: 'bottom-right', size: 140, inline: false })
 </script>
 
 <template>
-  <div v-if="name !== 'none' || $slots.default" class="kl-ornament" :class="`kl-ornament--${position}`" :style="{ width: `${size}px`, height: `${size * 1.25}px` }" aria-hidden="true">
+  <div v-if="name !== 'none' || $slots.default" :class="inline ? 'kl-ornament-inline' : ['kl-ornament', `kl-ornament--${position}`]" :style="inline ? undefined : { width: `${size}px`, height: `${size * 1.25}px` }" aria-hidden="true">
     <slot>
       <svg v-if="name === 'sprout'" viewBox="0 0 160 200" style="fill: none; stroke: var(--kl-accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round">
         <path d="M80 152 C78 122 84 96 80 60" />

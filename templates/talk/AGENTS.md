@@ -1,7 +1,15 @@
 # This talk
 
-Slides use `slidev-theme-kolam`. Start from `node_modules/slidev-theme-kolam/INDEX.md` (what exists), follow `AUTHORING.md` (the rules) exactly, and copy patterns from `example.md`.
+Slides use the kolam theme (`slidev-theme-kolam`).
 
-- Diagrams: Excalidraw SVG exports, background off, in `public/figures/`.
-- Recorded animations: `public/media/`.
-- This talk's ornament: _choose one and write it here_.
+- **To plan or build the talk with the director, step by step:** follow `node_modules/slidev-theme-kolam/skills/ad/SKILL.md` (the AD skill). Harnesses that load skills also find it in `.claude/skills/ad` and `.github/skills/ad`.
+- **What exists:** `node_modules/slidev-theme-kolam/INDEX.md`.
+- **The rules:** `node_modules/slidev-theme-kolam/AUTHORING.md`, followed exactly.
+- **Patterns to copy:** `node_modules/slidev-theme-kolam/example.md`.
+
+Talk files:
+
+- `talk.md`: the brief, outline and progress (kept by the AD)
+- `slides.md`: the deck; speaker notes are the recording transcript
+- `public/figures/`: Excalidraw SVG exports, background off
+- `public/media/`: recorded animations and demos

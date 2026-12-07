@@ -1,9 +1,8 @@
 <script setup lang="ts">
 // Closing slide. Markdown body: a short h1 (thanks, or the one-line takeaway).
-withDefaults(defineProps<{
+defineProps<{
   links?: { label: string, href: string }[]
-  ornament?: string
-}>(), { ornament: 'seedling' })
+}>()
 </script>
 
 <template>
@@ -14,7 +13,6 @@ withDefaults(defineProps<{
         <li v-for="l in links" :key="l.href"><span class="kl-kicker">{{ l.label }}</span> <a :href="l.href">{{ l.href.replace(/^https?:\/\//, '') }}</a></li>
       </ul>
     </div>
-    <KlOrnament :name="ornament" :size="140" />
   </div>
 </template>
 

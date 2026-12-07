@@ -1,10 +1,13 @@
 {
   "name": "@nondualworks/kolam-tokens",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "kolam design tokens: one source, built to CSS variables, JS, JSON, an UnoCSS theme and an Excalidraw palette.",
   "type": "module",
   "license": "MIT",
-  "files": ["src", "dist"],
+  "files": [
+    "src",
+    "dist"
+  ],
   "exports": {
     ".": "./dist/tokens.js",
     "./css": "./dist/tokens.css",

@@ -2,7 +2,7 @@
 
 kolam is Phanidhar's design system for talks and writing. It gives slides, the digital-garden blog and Excalidraw diagrams one family look, and it lets any agent (Copilot, Grok, Claude Code) produce on-style slides by following files in this repo instead of prompts.
 
-Version 0.1 · December 2026
+Version 0.2 · December 2026
 
 ## 1. Goals
 
@@ -59,18 +59,24 @@ Small named pieces that work anywhere.
 |---|---|
 | Kicker | Small mono label above a title |
 | Badge | Growth stage (seedling, budding, evergreen) or short label |
-| Mark | Highlighter stroke behind one key word |
+| Mark | A key word or phrase: highlight, underline or circle; set in the slide header (`marks:`) |
 | Note | Handwritten aside, with an optional arrow |
 | Punchline | The one line to remember, with a hand-drawn underline |
 | SketchBox | Wobbly double-stroked box: surface, sage, warm or hatched fill |
 | Figure | A diagram or image, with caption; inverts in dark mode |
-| Ornament | The talk's motif: built-in, image path or inline SVG |
+| Ornaments | Up to four corner motifs per slide: built-in drawing, image or handwritten label; set in the header (`ornaments:`), carried forward |
 
 ### 3.3 Layouts — per platform
 
 **Slides** (`packages/slidev-theme`): eleven layouts in three gaits, remembered as **OWL**: *Open* (cover, section, end), *Wander* (default, concept, compare, figure, figure-note) and *Land* (statement, turn, punch). The index with mnemonics and prompts is `packages/slidev-theme/INDEX.md`. Every slot is optional, so a slide never has to carry a subtitle or punchline it doesn't need. Full catalogue: `packages/slidev-theme/AUTHORING.md`.
 
 **Blog** (`packages/css/prose.css`): article (`.kl-prose`), post meta with growth badge and dates, margin notes, wide figures, callouts. The blog keeps its own templates (essay, note, garden index) in the blog repo; kolam supplies the styles.
+
+### 3.4 The AD skill — `packages/slidev-theme/skills/ad`
+
+An agent skill that works with any harness that loads skills (and with any other agent through `AGENTS.md`). The director brings the story; the AD runs four stages: **Story** (intent interview), **Screenplay** (shape, sections, landings), **Cinematography** (the slide picker: every option offered as a choice, read from `INDEX.md`) and **Wrap** (timing, taste check, recording checklist). It keeps `talk.md` (brief, outline, progress) and writes `slides.md` as it goes, so any answer can be changed later. Speaker notes are written as the recording transcript. For recorded talks it keeps a 2–3 minute guideline between landings, shown by `kolam-timing`, never enforced.
+
+kolam is the only theme, so the AD never asks about themes or light/dark mode.
 
 ## 4. Platform outputs
 
@@ -112,8 +118,9 @@ Agents changing kolam itself follow `AGENTS.md` at the repo root.
 
 | Version | Scope |
 |---|---|
-| 0.1 | Tokens, blocks, eleven slide layouts, prose styles, Excalidraw palette, reference deck (this release) |
-| 0.2 | First real talk built on it; adjust spacing and sizes from that experience |
+| 0.1 | Tokens, blocks, eleven slide layouts, prose styles, Excalidraw palette, reference deck |
+| 0.2 | Corner ornaments, underline and circle marks, the AD skill, `kolam-timing` (this release) |
+| 0.2.x | First real talk built on it (*Making work visible*); adjust from that experience |
 | 0.3 | Ornament set per topic (Wardley marker, team shapes, bounded-context outline) |
 | 0.4 | Blog starter in Astro using the prose styles; garden index and note templates |
 | later | Excalidraw library file of kolam-styled primitives; a Wardley rail block |

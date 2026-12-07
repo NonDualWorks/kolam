@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // A chapter divider. Markdown body: an h1, optionally a line under it.
-defineProps<{ number?: string | number, kicker?: string, ornament?: string }>()
+defineProps<{ number?: string | number, kicker?: string }>()
 </script>
 
 <template>
@@ -10,7 +10,6 @@ defineProps<{ number?: string | number, kicker?: string, ornament?: string }>()
       <span v-if="number !== undefined" class="kl-section-number">{{ String(number).padStart(2, '0') }}</span>
       <slot />
     </div>
-    <KlOrnament v-if="ornament" :name="ornament" :size="120" />
   </div>
 </template>
 

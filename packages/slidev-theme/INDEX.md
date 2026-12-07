@@ -3,11 +3,13 @@
 Everything kolam offers, on one page, arranged so you can remember it and prompt from memory.
 Full details for each item live in [AUTHORING.md](AUTHORING.md); the reference deck [example.md](example.md) shows every one.
 
+> **Easiest way in:** open your agent in a talk folder and say *"let's plan a talk"*. The **AD** skill asks the questions and picks from this page for you, so you don't have to remember any of it. See [The AD](#the-ad-your-assistant-director) at the end.
+
 ---
 
 ## The one mnemonic: **OWL**
 
-A talk moves in three gaits. Every layout belongs to exactly one.
+Every layout is one slide, and every layout belongs to one of three gaits, by the job it does.
 
 | | Gait | What it does | Layouts |
 |---|---|---|---|
@@ -30,6 +32,8 @@ end
 ```
 
 Every few minutes the audience gets a clear takeaway, because every section lands on one line.
+
+**OWL is a map of what exists, not a fixed order.** Any layout can go anywhere the story needs it. A common example is the *cold open*: a `statement` or `turn` straight after the cover, to hook people before the first section.
 
 ---
 
@@ -82,31 +86,86 @@ Rule of thumb: **one punch per section, at most.** It only works because the sli
 
 | Group | Block | What it does | Prompt |
 |---|---|---|---|
-| **Louder** | `KlMark` | Highlighter stroke behind one word | "Mark the word *property*." |
+| **Louder** | Marks | A word or phrase, marked three ways: **highlight**, **underline**, **circle** | "Circle the word *lever*." |
 | | `KlPunchline` | One line with a hand-drawn underline | "End with a punchline: *…*" |
 | **Softer** | `KlNote` | Handwritten aside, optional arrow | "Add a handwritten note pointing up: *defaults are decisions*." |
 | **Name** | `KlKicker` | Small mono label above a title | "Kicker: *Part two*." |
 | | `KlBadge` | Growth stage: seedling, budding, evergreen | "Badge it *budding*." |
 | **Box** | `KlSketchBox` | Wobbly box: surface, sage, warm, hatch | "Put that in a sage sketch box." |
 | | `KlFigure` | An image or Excalidraw export inside any slide | "Place `/figures/x.svg` with the caption *…*" |
-| **Motif** | `KlOrnament` | The talk's motif, on cover and end only | "Use `/ornaments/map.svg` as this talk's ornament." |
+| **Motif** | Ornaments | Up to four corners: built-in drawing, your image, or a handwritten label | "From this section on, put *Who* top-right." |
 
-Limits, so nothing shouts: **one Mark and one Note per slide; one ornament per talk.**
+Marks remember as **"highlight it, underline it, circle it"**: quiet, firmer, loudest.
+
+Taste, not technical limits: keep it to **one or two marks and one or two handwritten notes per slide**, and **one or two ornaments at a time**.
+
+### Marks
+
+Set them in the slide's header; the theme finds the words and marks the first match.
+
+```md
+---
+layout: statement
+marks:
+  lever: circle
+  first: underline
+---
+
+Leverage needs a lever. Find the lever first.
+```
+
+Inline also works: `<KlMark kind="circle">lever</KlMark>` (`kind`: `highlight` default, `underline`, `circle`).
+
+### Ornaments: the four corners
+
+```md
+---
+layout: section
+ornaments:
+  top-right: Who            # any text → a handwritten label
+  bottom-right: sprout      # built-in: sprout, seedling
+  bottom-left: /logo.svg    # an image path
+---
+```
+
+- A slide that sets `ornaments` **replaces the whole set**, and it **carries forward** until another slide sets it again. That makes per-section markers easy: set them once on the section slide.
+- `ornaments: none` clears them from that slide onward.
+- Put the talk's default in the deck's first header.
+- `punch`, `turn`, `figure` and `figure-note` never show ornaments; they need the space.
+- Top corners are for small labels and markers; big drawings belong at the bottom.
 
 ---
 
-## Settings you can put in any slide's header
+## Every property, by layout
 
-| Key | Where | What |
+Any property can be left out.
+
+| Property | Values | Layouts |
 |---|---|---|
-| `kicker` | most layouts | Small label, top left |
-| `badge` | most layouts | Growth stage or short label |
-| `ornament` | cover, section, statement, default, end | `sprout`, `seedling`, `none`, or an image path |
-| `note` | statement | Handwritten line under the statement |
-| `figure`, `alt`, `caption` | figure, figure-note | The diagram and its words |
-| `items` | concept | `[{ label, title, text }]` |
-| `leftLabel`, `rightLabel` | compare | The two headings |
-| `noPage` | default | Hide the page number |
+| `kicker` | short text | all except `punch`, `turn`, `end` |
+| `badge` | `seedling` · `budding` · `evergreen` · any short text | all except `section`, `punch`, `turn`, `end` |
+| `ornaments` | `{ top-left, top-right, bottom-left, bottom-right }`: `sprout` · `seedling` · image path · text · `none` | any (carries forward) |
+| `marks` | `{ "phrase": highlight · underline · circle }` | any |
+| `author`, `event`, `date` | text | `cover` |
+| `number` | 1, 2, 3… | `section` |
+| `note` | text (handwritten, under the statement) | `statement` |
+| `noteArrow` | `up` (default) · `down` · `left` · `right` · `none` | `statement` |
+| `items` | list of `{ label, title, text }`, 2–4 items | `concept` |
+| `leftLabel`, `rightLabel` | text | `compare` |
+| `figure` | path, e.g. `/figures/flow.svg` | `figure`, `figure-note` |
+| `alt` | one sentence: what the picture shows | `figure`, `figure-note` |
+| `caption` | text | `figure`, `figure-note` |
+| `captionStyle` | `hand` (default) · `plain` | `figure` |
+| `figureSide` | `right` (default) · `left` | `figure-note` |
+| `framed` | `true` · `false` | `figure`, `figure-note` |
+| `invert` | `true` (default; dark mode inverts the figure) · `false` (photos, screenshots) | `figure`, `figure-note` |
+| `treatment` | `none` · `warm` · `duotone` · `screenshot` | `figure`, `figure-note` |
+| `links` | list of `{ label, href }` | `end` |
+| `noPage` | `true` | `default` |
+
+Body slots, written in the slide's markdown: `::twist::` (`turn`), `::left::` and `::right::` (`compare`), `::note::` (`figure-note`).
+
+Speaker notes go last on every slide, inside `<!-- … -->`. They are the recording transcript.
 
 ---
 
@@ -178,4 +237,21 @@ A talk on why leaders' blanket advice to "leverage AI" for every problem doesn't
 
 > Using kolam (follow `node_modules/slidev-theme-kolam/INDEX.md` and `AUTHORING.md`), make a 12-slide talk on *X*.
 > Rhythm: cover → statement → section → 3 wander slides → turn → section → 3 wander slides → punch → end.
-> Diagrams: use `/figures/a.svg` and `/figures/b.svg`. Ornament: `sprout`. Voice: causal, no slogans.
+> Diagrams: use `/figures/a.svg` and `/figures/b.svg`. Ornaments: `bottom-right: sprout`. Voice: causal, no slogans.
+
+---
+
+## The AD: your assistant director
+
+The AD is a skill that ships with kolam (`skills/ad`). You bring the story; it asks the questions and writes the slides. Say *"let's plan a talk"* to start.
+
+| Stage | What it asks | What it writes |
+|---|---|---|
+| **Story** | What it's about, your raw thinking, the audience, the one take-away, live or recorded | `talk.md` brief |
+| **Screenplay** | Which shape (your Who · What · Where, sparkline, SCQA…), the sections, each section's landing line | `talk.md` outline, skeleton `slides.md` |
+| **Cinematography** | Deck title and ornaments once; then for each slide: layout, content, marks, extras, ornaments, notes | `slides.md` |
+| **Wrap** | Timing, taste check, missing figures, recording checklist | a short report |
+
+Every choice comes as a short list to pick from. At any time say **back**, **change slide 3's layout to figure**, **review**, **outline**, **preview**, **timing** or **pause**.
+
+For recorded talks it keeps a gentle **2–3 minute** target between landings, a guideline it shows, never a rule it enforces. `npx kolam-timing slides.md` gives the numbers from your notes.

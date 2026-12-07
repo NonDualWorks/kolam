@@ -6,20 +6,38 @@ kicker: Reference deck
 badge: evergreen
 author: Phanidhar
 event: kolam · every layout and block
+ornaments:
+  bottom-right: sprout
 ---
 
 # Designing for Adaptiveness
 
 Wardley maps, domains, team shapes and platforms: four lenses on one question.
 
+<!--
+This talk is about one question: how does a system keep up when the world moves?
+
+I'll come at it through four lenses I've been reading about: Wardley maps, domain-driven design, team topologies and platform engineering.
+-->
+
 ---
 layout: statement
 kicker: Designing for Adaptiveness
 badge: evergreen
 note: honestly, this is the whole talk
+marks:
+  property: highlight
 ---
 
-Adaptiveness isn’t a feature you add. It’s a <KlMark>property</KlMark> of how software, teams and business fit together.
+Adaptiveness isn’t a feature you add. It’s a property of how software, teams and business fit together.
+
+<!--
+Here's the whole talk in one line.
+
+You can't bolt adaptiveness on later. It comes from how the software, the teams and the business needs fit together.
+
+[pause]
+-->
 
 ---
 layout: turn
@@ -31,8 +49,18 @@ If you think AI can’t solve real problems, you haven’t used it enough.
 
 If you think it can solve every problem, you haven’t used it <KlMark>enough either</KlMark>.
 
+<!--
+If you think AI can't solve real problems, you haven't used it enough.
+
+[click]
+
+And if you think it can solve every problem, you haven't used it enough either.
+-->
+
 ---
 layout: punch
+marks:
+  product: underline
 ---
 
 Your platform is a product, whether you run it like one or not.
@@ -41,6 +69,9 @@ Your platform is a product, whether you run it like one or not.
 layout: section
 number: 1
 kicker: Part one
+ornaments:
+  top-right: the landscape
+  bottom-right: sprout
 ---
 
 # Seeing the landscape
@@ -159,7 +190,19 @@ export const service = definePlatformService({
 <KlNote arrow="up" class="mt-6">defaults are decisions</KlNote>
 
 ---
+layout: statement
+kicker: Marks from frontmatter
+marks:
+  lever: circle
+  first: underline
+---
+
+Leverage needs a lever. Find the lever first.
+
+---
 layout: end
+ornaments:
+  bottom-right: seedling
 links:
   - label: Slides
     href: https://github.com/NonDualWorks/kolam

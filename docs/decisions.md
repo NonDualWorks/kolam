@@ -43,3 +43,18 @@ Short records of choices that shape kolam. Newest last.
 
 ## 14. An index with mnemonics
 **Dec 2026.** `INDEX.md` lists everything on one page so a deck can be prompted from memory. Layouts group into OWL (Open, Wander, Land); blocks into Louder, Softer, Name, Box, Motif; colours into Paper, Ink, Leaf, Ember; type into Speak, Read, Scribble, Code.
+
+## 15. One theme, so no theme machinery
+**Dec 2026.** A theme manifest, registry and discovery skill were considered so the AD could work across themes. kolam is the only theme, so all of that waits until a second one exists. The AD reads kolam's `INDEX.md` directly.
+
+## 16. The AD: a picker, not a prompt
+**Dec 2026.** The director shouldn't have to remember what properties exist or what values they take. The AD offers every choice as a short list, reads its menu from `INDEX.md`, writes each answer straight into `slides.md` (so `back` and "change slide 3" just edit the file), and ships with the theme as a skill so any harness can use it. Named for the assistant director on a film set, who runs the departments while the director makes the calls.
+
+## 17. Notes are the transcript; clips are a guideline
+**Dec 2026.** Talks are mostly recorded and cut into short clips. Speaker notes are written to be read aloud and to serve as captions and cut points. A 2–3 minute stretch between landings is shown as a guide (`kolam-timing`), never enforced: the narrative decides where the cuts go.
+
+## 18. Corner ornaments, carried forward
+**Dec 2026.** Ornaments moved from a per-layout prop to four corners set in any slide's header. A setting carries forward until changed, so a section marker (Who, What, Where) is set once on its section slide. Stark and figure layouts never show them.
+
+## 19. Marks in the header
+**Dec 2026.** Highlight, underline and circle are set as `marks:` in the slide header, and a preparser wraps the first match. The text stays clean, and the AD can write marks without editing prose.

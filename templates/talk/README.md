@@ -7,9 +7,13 @@ Copy this folder next to your kolam checkout to start a new talk.
 mkdir -p ~/projects/talks
 cp -r ~/projects/kolam/templates/talk ~/projects/talks/my-talk
 cd ~/projects/talks/my-talk
-npm install
-npm run dev
+npm install          # also installs the AD skill into .claude/skills and .github/skills
+npm run dev          # live preview
 ```
 
-The three kolam packages are linked from your local checkout (`file:../../kolam/...`), so a token change shows up in every talk after `npm run build` in kolam.
-Once the packages are published to npm, replace the three `file:` entries with `"slidev-theme-kolam": "^0.1.0"`.
+Then open your agent in this folder and say **"let's plan a talk"**. The AD skill interviews you, drafts the outline, and builds `slides.md` slide by slide.
+
+- `npm run timing`: speaking time per slide and per stretch, from the speaker notes
+- `npm run export`: PDF
+
+The three kolam packages are linked from your local checkout (`file:../../kolam/...`). Once they're on npm, replace the three `file:` entries with `"slidev-theme-kolam": "^0.2.0"`.
