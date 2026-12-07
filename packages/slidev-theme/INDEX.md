@@ -12,12 +12,24 @@ A talk moves in three gaits. Every layout belongs to exactly one.
 | | Gait | What it does | Layouts |
 |---|---|---|---|
 | **O** | **Open** | Doors in and out of the talk | `cover` · `section` · `end` |
-| **W** | **Wander** | Zoom out, explore, explain | `default` · `concept` · `compare` · `figure` · `figure-note` |
+| **W** | **Wander** | Zoom out, explore, explain | `default` · `concept` · `compare` · `figure-note` · `figure` |
 | **L** | **Land** | Make the point hit | `statement` · `turn` · `punch` |
 
 > **Open the door, wander the garden, land the line.**
 
-A typical rhythm: *Open → Wander, Wander, Wander → Land → Wander… → Land → Open (end).*
+### The rhythm
+
+Open happens twice, once at each end. Wander and Land repeat for every section:
+
+```
+cover
+  section → wander · wander · wander → land
+  section → wander · wander → land
+  section → wander · wander · wander → land
+end
+```
+
+Every few minutes the audience gets a clear takeaway, because every section lands on one line.
 
 ---
 
@@ -35,15 +47,20 @@ Think of a building: front door, inner doors, exit.
 
 ## W · Wander: the garden
 
-Five ways to show something, from just words to just a picture. Remember them as **"Words, Ideas, Versus, Picture, Picture-and-words."**
+Five ways to show something, on a slider from all words to all picture. Remember them as **"Words, Ideas, Versus, Picture-and-words, Picture."** Pick whichever ones a section needs; you rarely use all five.
 
 | Layout | Mnemonic | Use it when | Prompt |
 |---|---|---|---|
-| `default` | **words** | A title and a few bullets, or code | "A default slide: *title*, three bullets: …" |
-| `concept` | **ideas in a row** | Two to four named ideas side by side | "A concept slide with four items: Wardley, DDD, Team Topologies, Platform." |
-| `compare` | **versus** | Before / after, A / B | "Compare slide, before vs after: …" |
-| `figure` | **picture** | A diagram that needs the whole slide | "Figure slide with `/figures/eks.svg`, title *Inside the cluster*." |
-| `figure-note` | **picture + words** | A diagram beside its takeaway | "Figure-note slide: `/figures/eks.svg` on the right, three bullets on the left." |
+| `default` | **words** | One thought: a title and a few lines or bullets, or code | "A default slide: *title*, three bullets: …" |
+| `concept` | **ideas in a row** | Several parallel thoughts, two to four cards side by side | "A concept slide with four items: Wardley, DDD, Team Topologies, Platform." |
+| `compare` | **versus** | Two things against each other: before / after, A / B | "Compare slide, before vs after: …" |
+| `figure-note` | **picture + words** | A diagram, plus a sentence on what to notice in it | "Figure-note slide: `/figures/eks.svg` on the right, three bullets on the left." |
+| `figure` | **picture** | A diagram that speaks for itself, filling the slide | "Figure slide with `/figures/eks.svg`, title *Inside the cluster*." |
+
+Two pairs people mix up:
+
+- **default vs concept:** default is *one* thought; concept is *several* thoughts you want seen together.
+- **figure vs figure-note:** figure is the picture *alone*; figure-note adds the takeaway *beside* it.
 
 ---
 
@@ -114,6 +131,28 @@ Dark mode is the same four, at night. Press `d` while presenting.
 | **Read** | IBM Plex Sans | Bullets, labels, captions |
 | **Scribble** | Kalam | Handwritten notes only |
 | **Code** | IBM Plex Mono | Code and kickers |
+
+---
+
+## Worked example: "Not every problem is an AI problem"
+
+A talk on why leaders' blanket advice to "leverage AI" for every problem doesn't help. Three sections; each one wanders and then lands.
+
+| # | Gait | Layout | Prompt |
+|---|---|---|---|
+| 1 | Open | `cover` | "Cover slide. Title: *Not every problem is an AI problem*. Kicker: *a platform view*." |
+| 2 | Open | `section` | "Section 1: *Where the advice comes from*." |
+| 3 | Wander | `concept` | "Concept slide, three items: *the mandate*, *the hype*, *the metrics leaders are measured on*." |
+| 4 | Wander | `default` | "Default slide: *What 'leverage AI' usually means in practice*, three bullets: …" |
+| 5 | Land | `statement` | "Statement: *Advice without a problem attached is a slogan.* Mark *slogan*." |
+| 6 | Open | `section` | "Section 2: *Where AI fits, and where it doesn't*." |
+| 7 | Wander | `compare` | "Compare slide. Left, *fits*: boilerplate, search, first drafts. Right, *doesn't*: unclear ownership, slow approvals, missing context." |
+| 8 | Wander | `figure-note` | "Figure-note with `/figures/delivery-flow.svg`. Takeaway: *the bottleneck is a handoff, not typing speed.*" |
+| 9 | Land | `turn` | "Turn slide. Setup: *If you think AI can't solve real problems, you haven't used it enough.* Twist: *If you think it solves every problem, you haven't used it enough either.*" |
+| 10 | Open | `section` | "Section 3: *Finding the lever*." |
+| 11 | Wander | `figure` | "Figure slide with `/figures/value-stream.svg`, title *Where the time actually goes*." |
+| 12 | Land | `punch` | "Punch slide: *Leverage needs a lever. Find the lever first.*" |
+| 13 | Open | `end` | "End slide: *Thank you*, with my handle." |
 
 ---
 
