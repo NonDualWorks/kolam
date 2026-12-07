@@ -8,6 +8,7 @@ withDefaults(defineProps<{
   captionStyle?: 'plain' | 'hand'
   framed?: boolean
   invert?: boolean
+  treatment?: 'none' | 'warm' | 'duotone' | 'screenshot'
   kicker?: string
   badge?: string
 }>(), { captionStyle: 'hand', framed: false, invert: true })
@@ -17,7 +18,7 @@ withDefaults(defineProps<{
   <div class="slidev-layout kl-figure-layout">
     <KlMeta :kicker="kicker" :badge="badge" />
     <div class="kl-figure-head"><slot /></div>
-    <KlFigure :src="figure" :alt="alt" :caption="caption" :caption-style="captionStyle" :framed="framed" :invert="invert" />
+    <KlFigure :src="figure" :alt="alt" :caption="caption" :caption-style="captionStyle" :framed="framed" :invert="invert" :treatment="treatment" />
   </div>
 </template>
 

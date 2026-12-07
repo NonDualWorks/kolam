@@ -9,13 +9,14 @@ withDefaults(defineProps<{
   captionStyle?: 'plain' | 'hand'
   framed?: boolean
   invert?: boolean
-}>(), { alt: '', captionStyle: 'plain', framed: false, invert: true })
+  treatment?: 'none' | 'warm' | 'duotone' | 'screenshot'
+}>(), { alt: '', captionStyle: 'plain', framed: false, invert: true, treatment: 'none' })
 </script>
 
 <template>
   <figure class="kl-figure" :class="{ 'kl-figure--framed': framed, 'kl-figure--invert': invert }">
     <div class="kl-figure-frame">
-      <img :src="src" :alt="alt">
+      <img :src="src" :alt="alt" :class="treatment !== 'none' ? `kl-img-${treatment}` : ''">
     </div>
     <figcaption v-if="caption" :class="{ 'kl-figure-caption--hand': captionStyle === 'hand' }">{{ caption }}</figcaption>
   </figure>

@@ -43,7 +43,7 @@ The page number shows by default.
 | `punch` | One stark line on empty paper; no badge, ornament, note or page number | — | One short paragraph; `<KlMark>` at most once |
 | `default` | Bullets, code, short prose | `noPage`, `ornament` | `# Title`, then content |
 | `concept` | Two to four named ideas side by side | `items: [{ label, title, text }]` | `# Title` and an optional line |
-| `figure` | A diagram that needs the whole slide | `figure` (path), `alt`, `caption`, `captionStyle` (`hand` default, or `plain`), `framed`, `invert` | `# Short title` only |
+| `figure` | A diagram that needs the whole slide | `figure` (path), `alt`, `caption`, `captionStyle` (`hand` default, or `plain`), `framed`, `invert`, `treatment` (`warm`, `duotone`, `screenshot`) | `# Short title` only |
 | `figure-note` | A diagram beside its takeaway | `figure`, `alt`, `caption`, `figureSide` (`right` default), `framed`, `invert` | `# Title` + up to three bullets; optional `::note::` slot |
 | `compare` | Before / after, option A / option B | `leftLabel`, `rightLabel` | `# Title`, then `::left::` and `::right::` |
 | `end` | Closing slide | `links: [{ label, href }]`, `ornament` (default `seedling`) | `# One line` |

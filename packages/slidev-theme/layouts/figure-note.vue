@@ -8,6 +8,7 @@ withDefaults(defineProps<{
   figureSide?: 'left' | 'right'
   framed?: boolean
   invert?: boolean
+  treatment?: 'none' | 'warm' | 'duotone' | 'screenshot'
   kicker?: string
   badge?: string
 }>(), { figureSide: 'right', framed: false, invert: true })
@@ -21,7 +22,7 @@ withDefaults(defineProps<{
         <slot />
         <div v-if="$slots.note" class="kl-figure-note-hand"><slot name="note" /></div>
       </div>
-      <KlFigure :src="figure" :alt="alt" :caption="caption" :framed="framed" :invert="invert" />
+      <KlFigure :src="figure" :alt="alt" :caption="caption" :framed="framed" :invert="invert" :treatment="treatment" />
     </div>
   </div>
 </template>

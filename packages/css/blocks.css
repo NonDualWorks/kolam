@@ -69,3 +69,8 @@
 .kl-sketchbox--warm { --kl-sb-bg: var(--kl-warm-soft); }
 .kl-sketchbox--hatch { --kl-sb-bg: repeating-linear-gradient(-40deg, color-mix(in srgb, var(--kl-accent) 28%, transparent) 0 1.6px, transparent 1.6px 8px), var(--kl-surface); }
 
+
+/* ---- Image treatments (photos and screenshots on paper) ---- */
+.kl-img-warm { filter: sepia(0.18) saturate(0.92) brightness(0.98); }
+.kl-img-duotone { filter: grayscale(1) sepia(0.35) hue-rotate(50deg) saturate(1.3) contrast(0.95); }
+.kl-img-screenshot { border: var(--kl-stroke-hair) solid var(--kl-rule); border-radius: var(--kl-radius-md); box-shadow: 0 6px 24px -12px color-mix(in srgb, var(--kl-stroke) 35%, transparent); }

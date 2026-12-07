@@ -134,6 +134,24 @@ Dark mode is the same four, at night. Press `d` while presenting.
 
 ---
 
+## Images: what to bring
+
+One rule for all of them: **no pure white or pure black backgrounds.** They break the paper.
+Slides and the Astro blog are both web pages, so the same files work in both; only Substack needs the paper colour baked into the image.
+
+| Kind | Format | Size | On a slide | On the blog |
+|---|---|---|---|---|
+| Diagrams (Excalidraw or any tool) | SVG, background off | any (vector) | `figure` / `figure-note`; inverts in dark mode | `<figure class="kl-sketch">`, or inline SVG so it picks up `--kl-*` colours |
+| Diagrams that only export bitmaps | PNG, transparent | 2× display: ~2000 px wide for a full slide | as above | ~1400 px wide for the reading column |
+| Photos | JPG or WebP | 1920 × 1080 for full bleed | `invert: false`, `treatment: warm` or `duotone` | Astro `<Image>` makes WebP/AVIF sizes; add `kl-img-warm` or `kl-img-duotone` |
+| Screenshots | PNG | 2× display | `invert: false`, `treatment: screenshot` (thin border, soft shadow) | `kl-img-screenshot` |
+| GSAP recordings | MP4 (H.264) | 1920 × 1080, recorded on paper `#F7F3EA` | `<video>` in `default` or `figure-note`, from `public/media/` | `<video>` with a poster frame |
+| Substack | PNG | 2× display | — | paper background **on**, since Substack loads no kolam styles |
+
+Always write `alt` text: one sentence saying what the picture shows, not what it looks like.
+
+---
+
 ## Worked example: "Not every problem is an AI problem"
 
 A talk on why leaders' blanket advice to "leverage AI" for every problem doesn't help. Three sections; each one wanders and then lands.
