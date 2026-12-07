@@ -1,0 +1,83 @@
+/* kolam: slide base. Every value comes from a --kl-* token. */
+
+.slidev-layout {
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  padding: 48px var(--kl-space-slide-margin);
+  background: var(--kl-bg);
+  color: var(--kl-text);
+  font-family: var(--kl-font-family-body);
+  font-size: var(--kl-font-size-slide-body);
+  line-height: var(--kl-font-line-height-body);
+  display: flex;
+  flex-direction: column;
+}
+
+.slidev-layout h1,
+.slidev-layout h2 {
+  margin: 0;
+  font-family: var(--kl-font-family-display);
+  font-weight: var(--kl-font-weight-regular);
+  letter-spacing: var(--kl-font-tracking-display);
+  line-height: var(--kl-font-line-height-snug);
+  color: var(--kl-text);
+}
+.slidev-layout h1 { font-size: var(--kl-font-size-slide-title); }
+.slidev-layout h2 { font-size: 28px; }
+.slidev-layout h3 {
+  margin: 0;
+  font-size: var(--kl-font-size-slide-body);
+  font-weight: var(--kl-font-weight-bold);
+}
+
+.slidev-layout h1 + p {
+  margin-top: var(--kl-space-3);
+  font-size: var(--kl-font-size-slide-subtitle);
+  color: var(--kl-text-muted);
+}
+
+.slidev-layout p { margin: var(--kl-space-3) 0 0; }
+.slidev-layout ul,
+.slidev-layout ol { margin: var(--kl-space-4) 0 0; padding-left: 1.2em; }
+.slidev-layout ul { list-style: disc; }
+.slidev-layout ol { list-style: decimal; }
+.slidev-layout li { margin-top: var(--kl-space-2); }
+.slidev-layout li::marker { color: var(--kl-accent); }
+
+.slidev-layout a { color: var(--kl-accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.slidev-layout strong { font-weight: var(--kl-font-weight-bold); }
+.slidev-layout em { font-family: var(--kl-font-family-display); font-style: italic; }
+
+.slidev-layout blockquote {
+  margin: var(--kl-space-5) 0 0;
+  padding: 0;
+  border: 0;
+  font-family: var(--kl-font-family-display);
+  font-size: 28px;
+  line-height: var(--kl-font-line-height-snug);
+  color: var(--kl-text);
+}
+
+.slidev-layout code {
+  font-family: var(--kl-font-family-mono);
+  font-size: 0.85em;
+  padding: 0.1em 0.35em;
+  border-radius: var(--kl-radius-sm);
+  background: var(--kl-well);
+}
+.slidev-layout pre,
+.slidev-layout .slidev-code {
+  margin-top: var(--kl-space-4);
+  padding: var(--kl-space-4) var(--kl-space-5) !important;
+  border-radius: var(--kl-radius-md);
+  background: var(--kl-well) !important;
+  font-size: 16px !important;
+  line-height: 1.6;
+}
+.slidev-layout pre code, .slidev-layout .slidev-code code { font-size: 16px !important; }
+.slidev-layout pre code { padding: 0; background: none; }
+
+/* main area grows; chrome sits at top */
+.kl-body { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
+.kl-center { justify-content: center; }

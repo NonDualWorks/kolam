@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <!-- Stand-in for an Excalidraw export: transparent background, dark ink, sketchy strokes.
+       Replace with your own export (Export image → SVG, Background off). -->
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-40)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#2F6B4F" stroke-opacity="0.35" stroke-width="1.6"/>
+    </pattern>
+  </defs>
+  <g fill="none" stroke="#1F2D28" stroke-linecap="round" stroke-linejoin="round">
+    <!-- cluster boundary -->
+    <path d="M192 34 C300 30 480 33 612 31 C614 120 611 240 613 330 C480 333 300 329 194 332 C191 240 194 120 192 34" stroke="#2F6B4F" stroke-width="1.8" stroke-dasharray="8 7"/>
+    <!-- load balancer -->
+    <path d="M22 142 C60 140 110 141 152 140 C153 160 152 190 153 212 C110 213 60 211 23 213 C21 190 22 160 22 142" stroke-width="1.7"/>
+    <path d="M24 140 C62 142 112 139 150 142 C151 165 154 188 151 214 C112 211 62 214 21 211 C23 188 20 165 24 140" stroke-width="1.2"/>
+    <!-- service -->
+    <path d="M232 140 C280 139 330 141 372 140 C373 160 372 190 373 212 C330 213 280 211 233 213 C231 190 232 160 232 140" fill="#F6E3BF" stroke-width="1.7"/>
+    <path d="M234 142 C282 140 332 143 370 139 C372 165 371 188 372 214 C332 212 282 215 231 211 C233 188 230 165 234 142" stroke-width="1.2"/>
+    <!-- pods -->
+    <path d="M432 72 C480 70 540 73 592 71 C593 90 592 112 593 132 C540 133 480 131 433 133 C431 112 432 90 432 72" fill="url(#hatch)" stroke-width="1.7"/>
+    <path d="M434 70 C482 73 542 69 590 73 C591 95 594 110 591 134 C542 131 482 134 431 131 C433 110 430 95 434 70" stroke-width="1.2"/>
+    <path d="M432 222 C480 220 540 223 592 221 C593 240 592 262 593 282 C540 283 480 281 433 283 C431 262 432 240 432 222" fill="url(#hatch)" stroke-width="1.7"/>
+    <path d="M434 220 C482 223 542 219 590 223 C591 245 594 260 591 284 C542 281 482 284 431 281 C433 260 430 245 434 220" stroke-width="1.2"/>
+    <!-- arrows -->
+    <path d="M154 177 C180 175 205 178 228 176" stroke-width="1.8"/>
+    <path d="M218 169 L229 176 L218 184" stroke-width="1.8"/>
+    <path d="M374 176 C400 174 405 120 428 104" stroke-width="1.8"/>
+    <path d="M416 101 L429 103 L423 114" stroke-width="1.8"/>
+    <path d="M374 178 C400 182 405 236 428 250" stroke-width="1.8"/>
+    <path d="M423 240 L429 251 L416 253" stroke-width="1.8"/>
+  </g>
+  <g font-family="Kalam, cursive" fill="#1F2D28" text-anchor="middle">
+    <text x="88" y="172" font-size="17" font-weight="700">Load balancer</text>
+    <text x="88" y="194" font-size="15">ALB</text>
+    <text x="302" y="172" font-size="17" font-weight="700">Service</text>
+    <text x="302" y="194" font-size="15">checkout</text>
+    <text x="512" y="98" font-size="17" font-weight="700">checkout-api</text>
+    <text x="512" y="120" font-size="15">pod 1</text>
+    <text x="512" y="248" font-size="17" font-weight="700">checkout-api</text>
+    <text x="512" y="270" font-size="15">pod 2</text>
+    <text x="214" y="58" font-size="16" fill="#2A5A43" text-anchor="start">EKS cluster · prod-east</text>
+  </g>
+</svg>

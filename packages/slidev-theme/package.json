@@ -1,0 +1,52 @@
+{
+  "name": "slidev-theme-kolam",
+  "version": "0.1.0",
+  "description": "kolam for Slidev: a calm, garden-like speaker style. Paper, ink, green and amber, with blocks for kickers, notes, highlights, badges, ornaments and Excalidraw figures.",
+  "license": "MIT",
+  "keywords": [
+    "slidev-theme",
+    "slidev"
+  ],
+  "engines": {
+    "slidev": ">=51.0.0"
+  },
+  "files": [
+    "components",
+    "layouts",
+    "setup",
+    "styles",
+    "public",
+    "uno.config.ts",
+    "AUTHORING.md",
+    "example.md"
+  ],
+  "scripts": {
+    "dev": "slidev example.md",
+    "build": "slidev build example.md",
+    "export": "slidev export example.md"
+  },
+  "dependencies": {
+    "@fontsource/fraunces": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@fontsource/kalam": "^5.3.1",
+    "@nondualworks/kolam-css": "*",
+    "@nondualworks/kolam-tokens": "*"
+  },
+  "devDependencies": {
+    "@slidev/cli": "^53.2.1",
+    "vue": "^3.5.0"
+  },
+  "slidev": {
+    "colorSchema": "both",
+    "defaults": {
+      "fonts": {
+        "provider": "none"
+      },
+      "canvasWidth": 980,
+      "aspectRatio": "16/9",
+      "transition": "fade",
+      "layout": "default"
+    }
+  }
+}

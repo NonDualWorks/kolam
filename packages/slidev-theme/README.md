@@ -1,0 +1,46 @@
+# slidev-theme-kolam
+
+The kolam speaker style for [Slidev](https://sli.dev): warm paper, ink, forest green and amber, with handwritten asides and slots for your Excalidraw diagrams.
+
+## Use it in a deck
+
+```bash
+npm i -D slidev-theme-kolam
+```
+
+```md
+---
+theme: kolam
+layout: cover
+author: Phanidhar
+---
+
+# Designing for Adaptiveness
+```
+
+Until the packages are on npm, link them from a local checkout: see `templates/talk/package.json`.
+
+Then add one line to your deck repo's `AGENTS.md` so every agent follows the same rules:
+
+```md
+Slides use slidev-theme-kolam. Follow node_modules/slidev-theme-kolam/AUTHORING.md exactly.
+```
+
+## What's inside
+
+- `layouts/`: cover, section, statement, default, concept, figure, figure-note, compare, end
+- `components/`: KlMark, KlNote, KlBadge, KlKicker, KlPunchline, KlSketchBox, KlFigure, KlOrnament, KlMeta
+- `styles/`: fonts (bundled), base slide styles, slide-only blocks
+- `setup/shiki.ts`: Everforest code highlighting, light and dark
+- `uno.config.ts`: utilities mapped to kolam tokens
+- `example.md`: the reference deck that shows every layout and block
+
+## Develop
+
+From the repo root:
+
+```bash
+npm install
+npm run deck        # builds tokens, then opens example.md
+npm run deck:build  # static build of the reference deck
+```

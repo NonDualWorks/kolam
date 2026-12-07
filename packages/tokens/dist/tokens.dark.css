@@ -1,0 +1,16 @@
+html.dark, [data-theme="dark"] {
+  --kl-highlight: #5e4a1e;
+  --kl-warm-soft: #3a2e17;
+  --kl-bg: var(--kl-night-900);
+  --kl-surface: var(--kl-night-800);
+  --kl-well: var(--kl-night-800);
+  --kl-text: var(--kl-night-100);
+  --kl-text-muted: var(--kl-night-300);
+  --kl-rule: var(--kl-ink-600);
+  --kl-stroke: var(--kl-night-100);
+  --kl-accent: var(--kl-green-300);
+  --kl-accent-strong: var(--kl-green-200);
+  --kl-accent-soft: var(--kl-night-700);
+  --kl-annotate: var(--kl-amber-400);
+  --kl-warm-text: var(--kl-amber-400);
+}

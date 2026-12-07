@@ -1,0 +1,11 @@
+{
+  "name": "kolam",
+  "private": true,
+  "description": "kolam: Phanidhar's design system for talks and writing. One set of tokens; Slidev, blog and Excalidraw outputs.",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "build": "npm run build -w @nondualworks/kolam-tokens",
+    "deck": "npm run build && npm run dev -w slidev-theme-kolam",
+    "deck:build": "npm run build && npm run build -w slidev-theme-kolam"
+  }
+}

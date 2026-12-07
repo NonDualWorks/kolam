@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+dist-deck/
+.slidev/
+*.log
+# tokens/dist is committed on purpose so consumers don't need a build step

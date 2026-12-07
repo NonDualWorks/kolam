@@ -1,0 +1,39 @@
+# Decisions
+
+Short records of choices that shape kolam. Newest last.
+
+## 1. A personal speaker style, separate from the Nondual Works brand
+**Dec 2026.** Talks and writing are Phanidhar's voice, not the product suite's. kolam can borrow from the brand later, but it doesn't depend on it.
+
+## 2. The "Garden" direction
+**Dec 2026.** Chosen after three taste rounds (Paper, Terminal, Swiss, Sketchbook, Survey map, Nondual, Riso print, Garden). Garden matches the planned blog (Maggie Appleton–style digital garden) and sits naturally beside Excalidraw diagrams. Swiss was rejected outright; Paper and Terminal survive as the light and dark modes.
+
+## 3. Tokens in DTCG JSON, built with Style Dictionary
+**Dec 2026.** DTCG is the emerging standard format and Style Dictionary reads it natively. One source builds CSS, JS, JSON, an UnoCSS theme and the Excalidraw palette, so no surface drifts.
+
+## 4. Role colours, with dark mode as role overrides
+**Dec 2026.** Components only use roles (`--kl-accent`, `--kl-text-muted`). Dark mode redefines roles and nothing else, so every component gets dark mode for free.
+
+## 5. Three layers: tokens, blocks, layouts
+**Dec 2026.** Templates with fixed fields (title, subtitle, punchline) were the starting idea. Every slot is optional instead, and small blocks compose into layouts, so slides aren't forced into a shape they don't need.
+
+## 6. Ornaments are slots, not decoration
+**Dec 2026.** The plant in the taste round was a placeholder. Each talk picks its own motif; the theme ships a few built-ins and accepts an image or inline SVG.
+
+## 7. Diagrams come from Excalidraw, not HTML
+**Dec 2026.** Diagrams are drawn in Excalidraw (and pe-visual-kit), exported as SVG with no background, and placed in a figure slot. The theme supplies paper, frame and caption; in dark mode it inverts the figure.
+
+## 8. Fonts bundled with Fontsource
+**Dec 2026.** Venue wifi can't be trusted. The Slidev theme bundles Fraunces, IBM Plex Sans, IBM Plex Mono and Kalam so a deck renders correctly offline.
+
+## 9. `figure`, not `src`, for the image key
+**Dec 2026.** Slidev reserves `src` in slide frontmatter for importing other slide files, so the figure layouts take `figure`.
+
+## 10. One monorepo
+**Dec 2026.** Tokens, shared CSS, the Slidev theme, docs and the talk template live together so a token change, its outputs and the reference deck move in one commit.
+
+## 11. Named kolam
+**Dec 2026.** First drafted as "trellis". Renamed to kolam: the hand-drawn South Indian threshold patterns, redrawn each morning around a fixed grid of dots. The fixed dots are the tokens; each talk or essay is a fresh pattern drawn around them. It also fits the sketchy, hand-drawn look.
+
+## 12. Substack gets images, not styles
+**Dec 2026.** Substack can't load custom CSS, so kolam reaches it only through exported images: header art and Excalidraw figures in the kolam palette. The full system applies on the Astro blog.

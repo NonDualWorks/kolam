@@ -1,0 +1,14 @@
+{
+  "name": "@nondualworks/kolam-css",
+  "version": "0.1.0",
+  "description": "kolam CSS: platform-neutral blocks (kicker, badge, mark, note, punchline, sketch box) and long-form prose styles for the blog.",
+  "license": "MIT",
+  "files": ["blocks.css", "prose.css", "README.md"],
+  "exports": {
+    "./blocks.css": "./blocks.css",
+    "./prose.css": "./prose.css"
+  },
+  "peerDependencies": {
+    "@nondualworks/kolam-tokens": "*"
+  }
+}

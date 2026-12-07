@@ -1,0 +1,27 @@
+{
+  "$description": "Set these as custom colours in Excalidraw so diagrams match kolam. Export SVG with background OFF; the theme supplies the paper.",
+  "stroke": {
+    "ink": "#1f2d28",
+    "accent": "#2f6b4f",
+    "annotate": "#a9671c",
+    "muted": "#5c665f"
+  },
+  "fill": {
+    "sage": "#dce6d9",
+    "warm": "#f6e3bf",
+    "raised": "#fcfaf5",
+    "highlight": "#f2d48a"
+  },
+  "canvasBackground": "#f7f3ea",
+  "darkMode": {
+    "canvasBackground": "#14201b",
+    "stroke": "#ece7dc",
+    "accent": "#8cc5a3",
+    "annotate": "#e6b062"
+  },
+  "fonts": {
+    "labels": "IBM Plex Sans (Excalidraw \"Normal\")",
+    "annotations": "Kalam, or Excalidraw \"Hand-drawn\""
+  },
+  "strokeWidth": "thin (1) or bold (2); sloppiness: artist (1)"
+}

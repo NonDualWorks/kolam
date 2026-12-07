@@ -1,0 +1,81 @@
+:root {
+  --kl-paper-50: #fcfaf5; /** raised paper: cards, figure frames */
+  --kl-paper-100: #f7f3ea; /** base paper: page and slide background */
+  --kl-paper-200: #efe9dc; /** sunk paper: code blocks, wells */
+  --kl-ink-400: #8b938c; /** faint: rules, disabled, decoration only */
+  --kl-ink-600: #5c665f; /** muted text (4.9:1 on paper-100) */
+  --kl-ink-900: #1f2d28; /** primary text and sketch strokes */
+  --kl-green-100: #edf2ea;
+  --kl-green-200: #dce6d9; /** sage: soft fills, badges, cluster areas */
+  --kl-green-300: #8cc5a3; /** accent on dark grounds */
+  --kl-green-600: #2f6b4f; /** primary accent */
+  --kl-green-700: #2a5a43;
+  --kl-green-800: #1f4a37;
+  --kl-amber-200: #f6e3bf; /** warm soft fill */
+  --kl-amber-300: #f2d48a; /** highlighter stroke */
+  --kl-amber-400: #e6b062; /** annotations on dark grounds */
+  --kl-amber-600: #a9671c; /** hand annotations (large text only on paper) */
+  --kl-amber-700: #7a4a12; /** amber text on amber-200 */
+  --kl-night-100: #ece7dc; /** dark-mode text */
+  --kl-night-300: #a8b2aa; /** dark-mode muted text */
+  --kl-night-700: #2a4136; /** dark-mode soft fill */
+  --kl-night-800: #1b2a24; /** dark-mode raised surface */
+  --kl-night-900: #14201b; /** dark-mode ground (forest at night) */
+  --kl-font-family-display: Fraunces, Georgia, serif; /** headlines, statements */
+  --kl-font-family-body: 'IBM Plex Sans', system-ui, sans-serif; /** body text, diagram labels */
+  --kl-font-family-mono: 'IBM Plex Mono', ui-monospace, monospace; /** code, kickers, metadata */
+  --kl-font-family-hand: Kalam, cursive; /** handwritten annotations only, never body copy */
+  --kl-font-weight-regular: 400;
+  --kl-font-weight-medium: 500;
+  --kl-font-weight-bold: 600;
+  --kl-font-size-slide-hero: 56px;
+  --kl-font-size-slide-statement: 46px;
+  --kl-font-size-slide-title: 36px;
+  --kl-font-size-slide-subtitle: 20px;
+  --kl-font-size-slide-body: 20px;
+  --kl-font-size-slide-note: 24px; /** Kalam annotations: at least 24px so amber passes 3:1 */
+  --kl-font-size-slide-label: 15px;
+  --kl-font-size-slide-kicker: 13px;
+  --kl-font-size-prose-h1: 2.6rem;
+  --kl-font-size-prose-h2: 1.75rem;
+  --kl-font-size-prose-h3: 1.3rem;
+  --kl-font-size-prose-body: 1.125rem;
+  --kl-font-size-prose-small: 0.9rem;
+  --kl-font-size-prose-note: 1.35rem;
+  --kl-font-line-height-tight: 1.1;
+  --kl-font-line-height-snug: 1.16;
+  --kl-font-line-height-body: 1.55;
+  --kl-font-line-height-prose: 1.7;
+  --kl-font-tracking-display: -0.01em;
+  --kl-font-tracking-kicker: 0.12em;
+  --kl-space-1: 4px;
+  --kl-space-2: 8px;
+  --kl-space-3: 12px;
+  --kl-space-4: 16px;
+  --kl-space-5: 24px;
+  --kl-space-6: 32px;
+  --kl-space-7: 48px;
+  --kl-space-8: 64px;
+  --kl-space-prose-measure: 68ch; /** max line length for blog body text */
+  --kl-radius-sm: 6px;
+  --kl-radius-md: 10px;
+  --kl-radius-pill: 999px;
+  --kl-stroke-hair: 1px;
+  --kl-stroke-sketch: 1.6px; /** hand-drawn outlines */
+  --kl-stroke-bold: 2px; /** arrows, dashed boundaries */
+  --kl-bg: var(--kl-paper-100);
+  --kl-surface: var(--kl-paper-50);
+  --kl-well: var(--kl-paper-200);
+  --kl-text: var(--kl-ink-900);
+  --kl-text-muted: var(--kl-ink-600);
+  --kl-rule: var(--kl-ink-400);
+  --kl-stroke: var(--kl-ink-900); /** diagram and sketch outlines */
+  --kl-accent: var(--kl-green-600);
+  --kl-accent-strong: var(--kl-green-800);
+  --kl-accent-soft: var(--kl-green-200);
+  --kl-annotate: var(--kl-amber-600); /** handwritten notes */
+  --kl-highlight: var(--kl-amber-300); /** highlighter mark behind a key word */
+  --kl-warm-soft: var(--kl-amber-200);
+  --kl-warm-text: var(--kl-amber-700);
+  --kl-space-slide-margin: var(--kl-space-8); /** outer margin on every slide */
+}
