@@ -44,7 +44,7 @@ One DTCG JSON file is the source of truth. Style Dictionary builds it into every
 | `color.palette` | paper, ink, green, amber, night scales | Raw values. Not used directly by components. |
 | `color.role` | bg, surface, well, text, text-muted, rule, stroke, accent, accent-strong, accent-soft, annotate, highlight, warm-soft, warm-text | What components use. Dark mode overrides roles only. |
 | `font.family` | display, body, mono, hand | |
-| `font.size.slide` | hero 56, statement 46, title 36, body 20, note 24, label 15, kicker 13 | For a 980 × 551 canvas. |
+| `font.size.slide` | punch 64, hero 56, statement 46, title 36, body 20, note 24, label 15, kicker 13 | For a 980 × 551 canvas. |
 | `font.size.prose` | h1 2.6rem … body 1.125rem | For reading. |
 | `space` | 4 → 64 px scale, slide margin, prose measure 68ch | |
 | `radius`, `stroke` | sm/md/pill; hair/sketch/bold | |
@@ -68,7 +68,7 @@ Small named pieces that work anywhere.
 
 ### 3.3 Layouts — per platform
 
-**Slides** (`packages/slidev-theme`): cover, section, statement, default, concept, figure, figure-note, compare, end. Every slot is optional, so a slide never has to carry a subtitle or punchline it doesn't need. Full catalogue: `packages/slidev-theme/AUTHORING.md`.
+**Slides** (`packages/slidev-theme`): eleven layouts in three gaits, remembered as **OWL**: *Open* (cover, section, end), *Wander* (default, concept, compare, figure, figure-note) and *Land* (statement, turn, punch). The index with mnemonics and prompts is `packages/slidev-theme/INDEX.md`. Every slot is optional, so a slide never has to carry a subtitle or punchline it doesn't need. Full catalogue: `packages/slidev-theme/AUTHORING.md`.
 
 **Blog** (`packages/css/prose.css`): article (`.kl-prose`), post meta with growth badge and dates, margin notes, wide figures, callouts. The blog keeps its own templates (essay, note, garden index) in the blog repo; kolam supplies the styles.
 
@@ -112,7 +112,7 @@ Agents changing kolam itself follow `AGENTS.md` at the repo root.
 
 | Version | Scope |
 |---|---|
-| 0.1 | Tokens, blocks, nine slide layouts, prose styles, Excalidraw palette, reference deck (this release) |
+| 0.1 | Tokens, blocks, eleven slide layouts, prose styles, Excalidraw palette, reference deck (this release) |
 | 0.2 | First real talk built on it; adjust spacing and sizes from that experience |
 | 0.3 | Ornament set per topic (Wardley marker, team shapes, bounded-context outline) |
 | 0.4 | Blog starter in Astro using the prose styles; garden index and note templates |

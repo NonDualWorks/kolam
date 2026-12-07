@@ -28,7 +28,8 @@ Slides use slidev-theme-kolam. Follow node_modules/slidev-theme-kolam/AUTHORING.
 
 ## What's inside
 
-- `layouts/`: cover, section, statement, default, concept, figure, figure-note, compare, end
+- `INDEX.md`: everything on one page, with mnemonics (OWL: Open, Wander, Land) and ready prompts
+- `layouts/`: cover, section, end · default, concept, compare, figure, figure-note · statement, turn, punch
 - `components/`: KlMark, KlNote, KlBadge, KlKicker, KlPunchline, KlSketchBox, KlFigure, KlOrnament, KlMeta
 - `styles/`: fonts (bundled), base slide styles, slide-only blocks
 - `setup/shiki.ts`: Everforest code highlighting, light and dark

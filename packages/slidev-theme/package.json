@@ -17,7 +17,7 @@
     "styles",
     "public",
     "uno.config.ts",
-    "AUTHORING.md",
+    "AUTHORING.md", "INDEX.md",
     "example.md"
   ],
   "scripts": {

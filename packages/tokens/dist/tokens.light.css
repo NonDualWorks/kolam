@@ -28,6 +28,7 @@
   --kl-font-weight-regular: 400;
   --kl-font-weight-medium: 500;
   --kl-font-weight-bold: 600;
+  --kl-font-size-slide-punch: 64px; /** punch and turn layouts: one line on empty paper */
   --kl-font-size-slide-hero: 56px;
   --kl-font-size-slide-statement: 46px;
   --kl-font-size-slide-title: 36px;

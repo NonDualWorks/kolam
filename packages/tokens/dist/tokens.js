@@ -917,6 +917,28 @@ export default {
     },
     size: {
       slide: {
+        punch: {
+          key: "{font.size.slide.punch}",
+          $value: "64px",
+          $description: "punch and turn layouts: one line on empty paper",
+          filePath: "src/tokens.json",
+          isSource: true,
+          $type: "dimension",
+          original: {
+            $value: "64px",
+            $description: "punch and turn layouts: one line on empty paper",
+            $type: "dimension",
+            key: "{font.size.slide.punch}",
+          },
+          name: "FontSizeSlidePunch",
+          attributes: {
+            category: "font",
+            type: "size",
+            item: "slide",
+            subitem: "punch",
+          },
+          path: ["font", "size", "slide", "punch"],
+        },
         hero: {
           key: "{font.size.slide.hero}",
           $value: "56px",

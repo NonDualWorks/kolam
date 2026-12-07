@@ -1,5 +1,7 @@
 # Writing a kolam deck
 
+Start with [INDEX.md](INDEX.md): every layout and block on one page, with mnemonics and prompts.
+
 Rules for anyone writing slides with `slidev-theme-kolam`: you, Copilot, Grok, Claude Code, any agent.
 Point your deck repo's `AGENTS.md` (or `CLAUDE.md`, or `.github/copilot-instructions.md`) at this file.
 
@@ -24,7 +26,8 @@ The same register as the writing:
 5. Diagrams are Excalidraw SVG exports with the background off, placed with the `figure` or `figure-note` layout. Never redraw a diagram in HTML.
 6. Handwriting (`KlNote`, captions in `hand` style) is for asides only, never for content the audience must read to follow.
 7. Ornaments are per talk. Pick one motif for the whole talk and set it on the cover and end slides only.
-8. Use the reference deck (`example.md`) as the pattern to copy, slide for slide.
+8. Use `punch` at most once per section; it only lands because the slides around it are calm.
+9. Use the reference deck (`example.md`) as the pattern to copy, slide for slide.
 
 ## Layouts
 
@@ -36,6 +39,8 @@ The page number shows by default.
 | `cover` | Opening slide | `author`, `event`, `date`, `ornament` (default `sprout`) | `# Title` and one subtitle line |
 | `section` | Chapter divider | `number`, `ornament` | `# Section title` |
 | `statement` | One big idea | `note` (handwritten line), `noteArrow` (`up` default), `ornament` | One paragraph; wrap the key word in `<KlMark>` |
+| `turn` | A two-beat line: setup, then the twist on the next click | — | Setup line, then `::twist::` and the twist line |
+| `punch` | One stark line on empty paper; no badge, ornament, note or page number | — | One short paragraph; `<KlMark>` at most once |
 | `default` | Bullets, code, short prose | `noPage`, `ornament` | `# Title`, then content |
 | `concept` | Two to four named ideas side by side | `items: [{ label, title, text }]` | `# Title` and an optional line |
 | `figure` | A diagram that needs the whole slide | `figure` (path), `alt`, `caption`, `captionStyle` (`hand` default, or `plain`), `framed`, `invert` | `# Short title` only |

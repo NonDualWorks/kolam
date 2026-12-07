@@ -22,6 +22,22 @@ note: honestly, this is the whole talk
 Adaptiveness isn’t a feature you add. It’s a <KlMark>property</KlMark> of how software, teams and business fit together.
 
 ---
+layout: turn
+---
+
+If you think AI can’t solve real problems, you haven’t used it enough.
+
+::twist::
+
+If you think it can solve every problem, you haven’t used it <KlMark>enough either</KlMark>.
+
+---
+layout: punch
+---
+
+Your platform is a product, whether you run it like one or not.
+
+---
 layout: section
 number: 1
 kicker: Part one

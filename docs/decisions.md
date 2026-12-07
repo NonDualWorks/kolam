@@ -37,3 +37,9 @@ Short records of choices that shape kolam. Newest last.
 
 ## 12. Substack gets images, not styles
 **Dec 2026.** Substack can't load custom CSS, so kolam reaches it only through exported images: header art and Excalidraw figures in the kolam palette. The full system applies on the Astro blog.
+
+## 13. Two rhythms: wander, then land
+**Dec 2026.** The talks zoom out and explore, then land a short, often contrarian line. The garden layouts carry the exploring. Two stark layouts were added for landing: `turn` (setup, then the twist on click) and `punch` (one line on empty paper). The calm around them is what makes them hit.
+
+## 14. An index with mnemonics
+**Dec 2026.** `INDEX.md` lists everything on one page so a deck can be prompted from memory. Layouts group into OWL (Open, Wander, Land); blocks into Louder, Softer, Name, Box, Motif; colours into Paper, Ink, Leaf, Ember; type into Speak, Read, Scribble, Code.

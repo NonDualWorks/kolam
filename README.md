@@ -11,10 +11,11 @@ One set of tokens feeds Slidev slides, a digital-garden blog and Excalidraw diag
 |---|---|
 | [`packages/tokens`](packages/tokens) · `@nondualworks/kolam-tokens` | Design tokens (DTCG JSON), built to CSS variables, JS, JSON, an UnoCSS theme and an Excalidraw palette |
 | [`packages/css`](packages/css) · `@nondualworks/kolam-css` | Shared blocks (mark, note, badge, kicker, punchline, sketch box) and long-form prose styles |
-| [`packages/slidev-theme`](packages/slidev-theme) · `slidev-theme-kolam` | The Slidev theme: nine layouts, block components, reference deck |
+| [`packages/slidev-theme`](packages/slidev-theme) · `slidev-theme-kolam` | The Slidev theme: eleven layouts, block components, reference deck |
 
 ## Docs
 
+- [INDEX.md](packages/slidev-theme/INDEX.md): everything available, with mnemonics and prompts (start here)
 - [SPEC.md](SPEC.md): what kolam is, its layers, outputs and roadmap
 - [AUTHORING.md](packages/slidev-theme/AUTHORING.md): rules for writing decks (for people and agents)
 - [docs/excalidraw.md](docs/excalidraw.md): palette and export settings for diagrams
