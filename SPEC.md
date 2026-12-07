@@ -72,7 +72,7 @@ Small named pieces that work anywhere.
 
 **Blog** (`packages/css/prose.css`): article (`.kl-prose`), post meta with growth badge and dates, margin notes, wide figures, callouts. The blog keeps its own templates (essay, note, garden index) in the blog repo; kolam supplies the styles.
 
-### 3.4 The AD skill — `packages/slidev-theme/skills/ad`
+### 3.4 The assistant-director skill — `packages/slidev-theme/skills/assistant-director`
 
 An agent skill that works with any harness that loads skills (and with any other agent through `AGENTS.md`). The director brings the story; the AD runs four stages: **Story** (intent interview), **Screenplay** (shape, sections, landings), **Cinematography** (the slide picker: every option offered as a choice, read from `INDEX.md`) and **Wrap** (timing, taste check, recording checklist). It keeps `talk.md` (brief, outline, progress) and writes `slides.md` as it goes, so any answer can be changed later. Speaker notes are written as the recording transcript. For recorded talks it keeps a 2–3 minute guideline between landings, shown by `kolam-timing`, never enforced.
 
@@ -119,7 +119,7 @@ Agents changing kolam itself follow `AGENTS.md` at the repo root.
 | Version | Scope |
 |---|---|
 | 0.1 | Tokens, blocks, eleven slide layouts, prose styles, Excalidraw palette, reference deck |
-| 0.2 | Corner ornaments, underline and circle marks, the AD skill, `kolam-timing` (this release) |
+| 0.2 | Corner ornaments, underline and circle marks, the assistant-director skill, `kolam-timing` (this release) |
 | 0.2.x | First real talk built on it (*Making work visible*); adjust from that experience |
 | 0.3 | Ornament set per topic (Wardley marker, team shapes, bounded-context outline) |
 | 0.4 | Blog starter in Astro using the prose styles; garden index and note templates |

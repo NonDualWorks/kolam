@@ -9,7 +9,7 @@ ornaments:
 
 # Your talk title
 
-The AD skill builds the rest of this file with you, one slide at a time.
+The assistant-director skill builds the rest of this file with you, one slide at a time.
 
 <!--
 Speaker notes go here, at the end of each slide. They are your recording transcript.

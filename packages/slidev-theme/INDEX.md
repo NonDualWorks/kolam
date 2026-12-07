@@ -3,7 +3,7 @@
 Everything kolam offers, on one page, arranged so you can remember it and prompt from memory.
 Full details for each item live in [AUTHORING.md](AUTHORING.md); the reference deck [example.md](example.md) shows every one.
 
-> **Easiest way in:** open your agent in a talk folder and say *"let's plan a talk"*. The **AD** skill asks the questions and picks from this page for you, so you don't have to remember any of it. See [The AD](#the-ad-your-assistant-director) at the end.
+> **Easiest way in:** open your agent in a talk folder and say *"let's plan a talk"*. The **assistant-director** skill asks the questions and picks from this page for you, so you don't have to remember any of it. See [The assistant director](#the-assistant-director) at the end. In Claude Code you can also type `/assistant-director`.
 
 ---
 
@@ -241,9 +241,9 @@ A talk on why leaders' blanket advice to "leverage AI" for every problem doesn't
 
 ---
 
-## The AD: your assistant director
+## The assistant director
 
-The AD is a skill that ships with kolam (`skills/ad`). You bring the story; it asks the questions and writes the slides. Say *"let's plan a talk"* to start.
+The assistant director ("the AD") is a skill that ships with kolam (`skills/assistant-director`). Start it by saying *"let's plan a talk"*, or in Claude Code with `/assistant-director`. You bring the story; it asks the questions and writes the slides.
 
 | Stage | What it asks | What it writes |
 |---|---|---|

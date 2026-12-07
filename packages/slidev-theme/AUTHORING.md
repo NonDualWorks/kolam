@@ -2,7 +2,7 @@
 
 Start with [INDEX.md](INDEX.md): every layout and block on one page, with mnemonics and prompts.
 
-To build a talk by answering questions instead, use the AD skill in [skills/ad/SKILL.md](skills/ad/SKILL.md).
+To build a talk by answering questions instead, use the assistant-director skill in [skills/assistant-director/SKILL.md](skills/assistant-director/SKILL.md).
 
 Rules for anyone writing slides with `slidev-theme-kolam`: you, Copilot, Grok, Claude Code, any agent.
 Point your deck repo's `AGENTS.md` (or `CLAUDE.md`, or `.github/copilot-instructions.md`) at this file.

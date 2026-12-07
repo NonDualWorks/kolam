@@ -11,7 +11,7 @@ One set of tokens feeds Slidev slides, a digital-garden blog and Excalidraw diag
 |---|---|
 | [`packages/tokens`](packages/tokens) · `@nondualworks/kolam-tokens` | Design tokens (DTCG JSON), built to CSS variables, JS, JSON, an UnoCSS theme and an Excalidraw palette |
 | [`packages/css`](packages/css) · `@nondualworks/kolam-css` | Shared blocks (mark, note, badge, kicker, punchline, sketch box) and long-form prose styles |
-| [`packages/slidev-theme`](packages/slidev-theme) · `slidev-theme-kolam` | The Slidev theme: eleven layouts, blocks, corner ornaments, the AD skill, `kolam-timing`, reference deck |
+| [`packages/slidev-theme`](packages/slidev-theme) · `slidev-theme-kolam` | The Slidev theme: eleven layouts, blocks, corner ornaments, the assistant-director skill, `kolam-timing`, reference deck |
 
 ## Docs
 
@@ -24,7 +24,7 @@ One set of tokens feeds Slidev slides, a digital-garden blog and Excalidraw diag
 
 ## Building a talk
 
-Copy `templates/talk`, run `npm install`, open your agent there and say **"let's plan a talk"**. The AD skill interviews you, drafts the outline and builds the slides with you, one choice at a time.
+Copy `templates/talk`, run `npm install`, open your agent there and say **"let's plan a talk"**. The assistant-director skill interviews you, drafts the outline and builds the slides with you, one choice at a time.
 
 ## Quick start
 

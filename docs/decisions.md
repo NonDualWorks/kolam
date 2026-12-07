@@ -58,3 +58,6 @@ Short records of choices that shape kolam. Newest last.
 
 ## 19. Marks in the header
 **Dec 2026.** Highlight, underline and circle are set as `marks:` in the slide header, and a preparser wraps the first match. The text stays clean, and the AD can write marks without editing prose.
+
+## 20. Named assistant-director
+**Dec 2026.** "AD" alone reads as "advert" and is hard to search for. The skill is `assistant-director`; in conversation it's still "the AD".

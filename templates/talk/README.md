@@ -7,11 +7,11 @@ Copy this folder next to your kolam checkout to start a new talk.
 mkdir -p ~/projects/talks
 cp -r ~/projects/kolam/templates/talk ~/projects/talks/my-talk
 cd ~/projects/talks/my-talk
-npm install          # also installs the AD skill into .claude/skills and .github/skills
+npm install          # also installs the assistant-director skill into .claude/skills and .github/skills
 npm run dev          # live preview
 ```
 
-Then open your agent in this folder and say **"let's plan a talk"**. The AD skill interviews you, drafts the outline, and builds `slides.md` slide by slide.
+Then open your agent in this folder and say **"let's plan a talk"**. The assistant-director skill interviews you, drafts the outline, and builds `slides.md` slide by slide.
 
 - `npm run timing`: speaking time per slide and per stretch, from the speaker notes
 - `npm run export`: PDF
