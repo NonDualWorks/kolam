@@ -41,7 +41,21 @@ IBM Plex Sans and Kalam are installed in Pixelmator Pro, so surgical edits to an
 
 Save to `public/figures/` in the deck (or the blog's `public/figures/`) and use `layout: figure` / `figure-note`, or `<figure class="kl-sketch">` on the blog.
 
+## Diagram roles
+
+For diagrams with meaning in their colours (who owns a thing, what state it's in), use the `diagram` roles in `color.diagram` (also in `excalidraw-palette.json` and as `--kl-diagram-*` CSS variables):
+
+| Role | Stroke | Fill | Means |
+|---|---|---|---|
+| platform | `#2F6B4F` leaf | `#DCE6D9` sage | platform-owned |
+| app | `#6B4E8C` plum | `#E8E0EF` | app-owned |
+| mesh | `#3E6A8A` dusty blue | `#D5E4EF` | mesh-owned |
+| neutral | `#5C665F` | `#EFE9DC` | shared |
+| pending | `#A9671C` amber | `#F2D48A` | waiting |
+| passed | `#3F8F4F` | `#D3EBCB` | done, ok (brighter than platform green on purpose) |
+| blocked | `#B4432F` brick | `#F4D3C9` | stopped |
+| surface | | `#FCFAF5` | anything that would be white |
+
 ## pe-visual-kit
 
-When pe-visual-kit primitives are drawn with this palette, they drop into kolam slides without any changes.
-Keeping its colour constants pointed at these values (or at `@nondualworks/kolam-tokens/excalidraw`) is the one link between the two repos.
+pe-visual-kit builds its Excalidraw libraries in two palettes: **classic** (Excalidraw's colours) and **kolam**. The kolam libraries (`pe-kit-sketchy-kolam.excalidrawlib`, `pe-kit-clean-kolam.excalidrawlib`) read these diagram roles from kolam's built `excalidraw-palette.json`; nothing is copied. Change a role here, run `npm run build` in kolam, then `npm run build` in pe-visual-kit, and every component picks it up.

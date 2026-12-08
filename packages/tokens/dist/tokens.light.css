@@ -21,6 +21,20 @@
   --kl-night-700: #2a4136; /** dark-mode soft fill */
   --kl-night-800: #1b2a24; /** dark-mode raised surface */
   --kl-night-900: #14201b; /** dark-mode ground (forest at night) */
+  --kl-diagram-ink-strong: #2c3a34; /** heavier dark strokes and dark fills */
+  --kl-diagram-muted: #6f7871; /** secondary text and captions (4.5:1 on paper) */
+  --kl-diagram-app-stroke: #6b4e8c; /** plum: app-owned things */
+  --kl-diagram-app-bg: #e8e0ef;
+  --kl-diagram-app-light: #f4f0f8;
+  --kl-diagram-mesh-stroke: #3e6a8a; /** dusty blue: mesh-owned things */
+  --kl-diagram-mesh-bg: #d5e4ef;
+  --kl-diagram-mesh-light: #eaf1f7;
+  --kl-diagram-warm-soft: #fbf1de;
+  --kl-diagram-blush-bg: #f4e6e0; /** soft warm fill for messages and events */
+  --kl-diagram-passed-stroke: #3f8f4f; /** brighter than platform green, so the two never read as one */
+  --kl-diagram-passed-bg: #d3ebcb;
+  --kl-diagram-blocked-stroke: #b4432f;
+  --kl-diagram-blocked-bg: #f4d3c9;
   --kl-font-family-display: Fraunces, Georgia, serif; /** headlines, statements */
   --kl-font-family-body: 'IBM Plex Sans', system-ui, sans-serif; /** body text, diagram labels */
   --kl-font-family-mono: 'IBM Plex Mono', ui-monospace, monospace; /** code, kickers, metadata */
@@ -78,5 +92,19 @@
   --kl-highlight: var(--kl-amber-300); /** highlighter mark behind a key word */
   --kl-warm-soft: var(--kl-amber-200);
   --kl-warm-text: var(--kl-amber-700);
+  --kl-diagram-ink: var(--kl-ink-900); /** default stroke and text */
+  --kl-diagram-surface: var(--kl-paper-50); /** in place of white fills */
+  --kl-diagram-canvas: var(--kl-paper-100); /** drawing canvas while authoring; not exported */
+  --kl-diagram-platform-stroke: var(--kl-green-600);
+  --kl-diagram-platform-bg: var(--kl-green-200);
+  --kl-diagram-platform-light: var(--kl-green-100);
+  --kl-diagram-neutral-stroke: var(--kl-ink-600);
+  --kl-diagram-neutral-bg: var(--kl-paper-200);
+  --kl-diagram-neutral-light: var(--kl-paper-50);
+  --kl-diagram-frame-stroke: var(--kl-ink-400);
+  --kl-diagram-warm-stroke: var(--kl-amber-600);
+  --kl-diagram-warm-bg: var(--kl-amber-200);
+  --kl-diagram-pending-stroke: var(--kl-amber-600);
+  --kl-diagram-pending-bg: var(--kl-amber-300);
   --kl-space-slide-margin: var(--kl-space-8); /** outer margin on every slide */
 }

@@ -61,3 +61,6 @@ Short records of choices that shape kolam. Newest last.
 
 ## 20. Named assistant-director
 **Dec 2026.** "AD" alone reads as "advert" and is hard to search for. The skill is `assistant-director`; in conversation it's still "the AD".
+
+## 21. Diagram roles live in kolam; pe-visual-kit reads them
+**Dec 2026.** pe-visual-kit colours mean ownership (platform, app, mesh) and state (pending, passed, blocked). kolam's tokens gained a `color.diagram` group with those roles in kolam's colours (plum for app, dusty blue for mesh, a passed green brighter than platform green). pe-visual-kit keeps its classic palette and builds a kolam palette from these roles at build time, with identical shapes, so the two repos stay separate and never copy colours.

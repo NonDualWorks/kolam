@@ -19,6 +19,56 @@
     "accent": "#8cc5a3",
     "annotate": "#e6b062"
   },
+  "diagram": {
+    "ink": "#1f2d28",
+    "ink-strong": "#2c3a34",
+    "muted": "#6f7871",
+    "surface": "#fcfaf5",
+    "canvas": "#f7f3ea",
+    "platform": {
+      "stroke": "#2f6b4f",
+      "bg": "#dce6d9",
+      "light": "#edf2ea"
+    },
+    "app": {
+      "stroke": "#6b4e8c",
+      "bg": "#e8e0ef",
+      "light": "#f4f0f8"
+    },
+    "mesh": {
+      "stroke": "#3e6a8a",
+      "bg": "#d5e4ef",
+      "light": "#eaf1f7"
+    },
+    "neutral": {
+      "stroke": "#5c665f",
+      "bg": "#efe9dc",
+      "light": "#fcfaf5"
+    },
+    "frame": {
+      "stroke": "#8b938c"
+    },
+    "warm": {
+      "stroke": "#a9671c",
+      "bg": "#f6e3bf",
+      "soft": "#fbf1de"
+    },
+    "blush": {
+      "bg": "#f4e6e0"
+    },
+    "pending": {
+      "stroke": "#a9671c",
+      "bg": "#f2d48a"
+    },
+    "passed": {
+      "stroke": "#3f8f4f",
+      "bg": "#d3ebcb"
+    },
+    "blocked": {
+      "stroke": "#b4432f",
+      "bg": "#f4d3c9"
+    }
+  },
   "fonts": {
     "labels": "IBM Plex Sans (Excalidraw \"Normal\")",
     "annotations": "Kalam, or Excalidraw \"Hand-drawn\""

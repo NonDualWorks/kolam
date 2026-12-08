@@ -19,6 +19,7 @@ const trName = {
     const p = token.path;
     if (p[0] === 'color' && p[1] === 'role') return `kl-${p.slice(2).join('-')}`;
     if (p[0] === 'color' && p[1] === 'palette') return `kl-${p.slice(2).join('-')}`;
+    if (p[0] === 'color' && p[1] === 'diagram') return `kl-diagram-${p.slice(2).join('-')}`;
     return `kl-${p.join('-')}`;
   },
 };
@@ -101,6 +102,7 @@ const excalidraw = {
   fill: { sage: p.green['200'], warm: p.amber['200'], raised: p.paper['50'], highlight: p.amber['300'] },
   canvasBackground: p.paper['100'],
   darkMode: { canvasBackground: p.night['900'], stroke: p.night['100'], accent: p.green['300'], annotate: p.amber['400'] },
+  diagram: t.color.diagram,
   fonts: { labels: 'IBM Plex Sans (Excalidraw "Normal")', annotations: 'Kalam, or Excalidraw "Hand-drawn"' },
   strokeWidth: 'thin (1) or bold (2); sloppiness: artist (1)',
 };
