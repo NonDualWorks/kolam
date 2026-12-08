@@ -64,3 +64,6 @@ Short records of choices that shape kolam. Newest last.
 
 ## 21. Diagram roles live in kolam; pe-visual-kit reads them
 **Dec 2026.** pe-visual-kit colours mean ownership (platform, app, mesh) and state (pending, passed, blocked). kolam's tokens gained a `color.diagram` group with those roles in kolam's colours (plum for app, dusty blue for mesh, a passed green brighter than platform green). pe-visual-kit keeps its classic palette and builds a kolam palette from these roles at build time, with identical shapes, so the two repos stay separate and never copy colours.
+
+## 22. A separate wash for the mesh boundary
+**Dec 2026.** The mesh boundary is drawn see-through (hatched, 45% opacity), and kolam's pale mesh blue vanished into the paper at that opacity. Solid mesh parts need a light fill, so one colour can't do both. `diagram.mesh.wash` (`#7FB0DE`) is used only by the boundary; solid parts keep a light fill (`#C9DCEC`), and mesh text deepened to `#2B5D88`.

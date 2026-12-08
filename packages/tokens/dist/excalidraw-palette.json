@@ -36,9 +36,10 @@
       "light": "#f4f0f8"
     },
     "mesh": {
-      "stroke": "#3e6a8a",
-      "bg": "#d5e4ef",
-      "light": "#eaf1f7"
+      "stroke": "#2b5d88",
+      "bg": "#c9dcec",
+      "light": "#eaf1f7",
+      "wash": "#7fb0de"
     },
     "neutral": {
       "stroke": "#5c665f",

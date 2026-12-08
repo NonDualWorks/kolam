@@ -49,7 +49,7 @@ For diagrams with meaning in their colours (who owns a thing, what state it's in
 |---|---|---|---|
 | platform | `#2F6B4F` leaf | `#DCE6D9` sage | platform-owned |
 | app | `#6B4E8C` plum | `#E8E0EF` | app-owned |
-| mesh | `#3E6A8A` dusty blue | `#D5E4EF` | mesh-owned |
+| mesh | `#2B5D88` dusty blue | `#C9DCEC`; the see-through mesh boundary uses `#7FB0DE` (wash) | mesh-owned |
 | neutral | `#5C665F` | `#EFE9DC` | shared |
 | pending | `#A9671C` amber | `#F2D48A` | waiting |
 | passed | `#3F8F4F` | `#D3EBCB` | done, ok (brighter than platform green on purpose) |

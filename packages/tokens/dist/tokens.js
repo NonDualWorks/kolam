@@ -1003,14 +1003,14 @@ export default {
       mesh: {
         stroke: {
           key: "{color.diagram.mesh.stroke}",
-          $value: "#3e6a8a",
-          $description: "dusty blue: mesh-owned things",
+          $value: "#2b5d88",
+          $description: "mesh outlines and text",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#3E6A8A",
-            $description: "dusty blue: mesh-owned things",
+            $value: "#2B5D88",
+            $description: "mesh outlines and text",
             $type: "color",
             key: "{color.diagram.mesh.stroke}",
           },
@@ -1025,12 +1025,14 @@ export default {
         },
         bg: {
           key: "{color.diagram.mesh.bg}",
-          $value: "#d5e4ef",
+          $value: "#c9dcec",
+          $description: "solid mesh parts: ingress gateway, envoy tab",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#D5E4EF",
+            $value: "#C9DCEC",
+            $description: "solid mesh parts: ingress gateway, envoy tab",
             $type: "color",
             key: "{color.diagram.mesh.bg}",
           },
@@ -1062,6 +1064,30 @@ export default {
             subitem: "light",
           },
           path: ["color", "diagram", "mesh", "light"],
+        },
+        wash: {
+          key: "{color.diagram.mesh.wash}",
+          $value: "#7fb0de",
+          $description:
+            "the see-through mesh boundary: hatched at 45% opacity, so it needs a stronger blue than the solid fills",
+          filePath: "src/tokens.json",
+          isSource: true,
+          $type: "color",
+          original: {
+            $value: "#7FB0DE",
+            $description:
+              "the see-through mesh boundary: hatched at 45% opacity, so it needs a stronger blue than the solid fills",
+            $type: "color",
+            key: "{color.diagram.mesh.wash}",
+          },
+          name: "ColorDiagramMeshWash",
+          attributes: {
+            category: "color",
+            type: "diagram",
+            item: "mesh",
+            subitem: "wash",
+          },
+          path: ["color", "diagram", "mesh", "wash"],
         },
       },
       neutral: {
