@@ -3,7 +3,7 @@
 //
 //   ornaments:
 //     top-right: Who          # any other text → a handwritten label
-//     bottom-right: sprout    # built-in: sprout, seedling
+//     bottom-right: stack     # built-in: stack (default), kolam, sprout, seedling
 //     bottom-left: /logo.svg  # an image path
 //
 // A slide that sets `ornaments` replaces the whole set, and it carries forward to later slides
@@ -18,7 +18,7 @@ type Entry = string | { name?: string, src?: string, text?: string, size?: numbe
 const CORNERS: Corner[] = ['top-left', 'top-right', 'bottom-left', 'bottom-right']
 const BARE_LAYOUTS = ['punch', 'turn', 'figure', 'figure-note']
 const BIG_LAYOUTS = ['cover', 'section', 'end']
-const BUILT_INS = ['sprout', 'seedling']
+const BUILT_INS = ['stack', 'kolam', 'sprout', 'seedling']
 
 const { $page, $frontmatter } = useSlideContext()
 const { slides } = useNav()

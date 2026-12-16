@@ -7,7 +7,7 @@ badge: evergreen
 author: Phanidhar
 event: kolam · every layout and block
 ornaments:
-  bottom-right: sprout
+  bottom-right: stack
 ---
 
 # Designing for Adaptiveness
@@ -71,7 +71,7 @@ number: 1
 kicker: Part one
 ornaments:
   top-right: the landscape
-  bottom-right: sprout
+  bottom-right: stack
 ---
 
 # Seeing the landscape

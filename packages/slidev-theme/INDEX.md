@@ -123,7 +123,7 @@ Inline also works: `<KlMark kind="circle">lever</KlMark>` (`kind`: `highlight` d
 layout: section
 ornaments:
   top-right: Who            # any text → a handwritten label
-  bottom-right: sprout      # built-in: sprout, seedling
+  bottom-right: stack       # built-in: stack (default), kolam, sprout, seedling
   bottom-left: /logo.svg    # an image path
 ---
 ```
@@ -144,7 +144,7 @@ Any property can be left out.
 |---|---|---|
 | `kicker` | short text | all except `punch`, `turn`, `end` |
 | `badge` | `seedling` · `budding` · `evergreen` · any short text | all except `section`, `punch`, `turn`, `end` |
-| `ornaments` | `{ top-left, top-right, bottom-left, bottom-right }`: `sprout` · `seedling` · image path · text · `none` | any (carries forward) |
+| `ornaments` | `{ top-left, top-right, bottom-left, bottom-right }`: `stack` · `kolam` · `sprout` · `seedling` · image path · text · `none` | any (carries forward) |
 | `marks` | `{ "phrase": highlight · underline · circle }` | any |
 | `author`, `event`, `date` | text | `cover` |
 | `number` | 1, 2, 3… | `section` |
@@ -237,7 +237,7 @@ A talk on why leaders' blanket advice to "leverage AI" for every problem doesn't
 
 > Using kolam (follow `node_modules/slidev-theme-kolam/INDEX.md` and `AUTHORING.md`), make a 12-slide talk on *X*.
 > Rhythm: cover → statement → section → 3 wander slides → turn → section → 3 wander slides → punch → end.
-> Diagrams: use `/figures/a.svg` and `/figures/b.svg`. Ornaments: `bottom-right: sprout`. Voice: causal, no slogans.
+> Diagrams: use `/figures/a.svg` and `/figures/b.svg`. Ornaments: `bottom-right: stack`. Voice: causal, no slogans.
 
 ---
 

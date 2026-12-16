@@ -63,7 +63,7 @@ The page number shows by default.
 | `<KlPunchline>` | The line to remember, with a hand-drawn underline | `<KlPunchline>Teams move as fast as their slowest dependency.</KlPunchline>` |
 | `<KlSketchBox>` | Wobbly box for a callout | `<KlSketchBox fill="sage">…</KlSketchBox>` (`surface`, `sage`, `warm`, `hatch`, `none`) |
 | `<KlFigure>` | A figure inside any layout | `<KlFigure src="/figures/x.svg" alt="…" caption="…" />` |
-| Ornaments | Corner motifs: built-in, image or handwritten label | Header: `ornaments: { top-right: Who, bottom-right: sprout }`. `<KlOrnament>` only to place a motif outside a corner |
+| Ornaments | Corner motifs: built-in, image or handwritten label | Header: `ornaments: { top-right: Who, bottom-right: stack }`. `<KlOrnament>` only to place a motif outside a corner |
 
 UnoCSS utilities resolve to tokens and follow dark mode: `text-kl-accent`, `bg-kl-accent-soft`, `font-hand`, `font-display`, `rounded-md`.
 Use them only for spacing and small arrangements (`mt-6`, `grid grid-cols-2 gap-8`), not to restyle text.
@@ -84,7 +84,7 @@ The plant is only the default. Each talk chooses its own motif, and sections can
 ```md
 ornaments:
   top-right: Who            # text → handwritten label
-  bottom-right: sprout      # built-ins: sprout, seedling
+  bottom-right: stack       # built-ins: stack (default), kolam, sprout, seedling
   bottom-left: /ornaments/wardley-marker.svg
 ```
 

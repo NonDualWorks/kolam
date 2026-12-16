@@ -11,7 +11,7 @@ Ask only what differs per talk. Never ask about theme or light/dark.
 1. **Title** (free text; suggest from the brief)
 2. **Subtitle line** (free text; skip allowed)
 3. **Author**, **event**, **date** (free text; skip allowed)
-4. **Talk ornaments**: the motif in the corners for the whole talk. Options: *sprout bottom-right* · *seedling bottom-right* · *a handwritten label* · *an image of mine* · *none*. If a label or image, ask which corner (top-left, top-right, bottom-left, bottom-right).
+4. **Talk ornaments**: the motif in the corners for the whole talk. Options: *stack bottom-right* (the default: a layer stack, for platform talks) · *kolam bottom-right* (the dot grid) · *sprout bottom-right* · *seedling bottom-right* · *a handwritten label* · *an image of mine* · *none*. If a label or image, ask which corner (top-left, top-right, bottom-left, bottom-right).
 
 Write the headmatter (it is also slide 1, the cover):
 
@@ -22,7 +22,7 @@ title: Making work visible
 layout: cover
 author: Phanidhar
 ornaments:
-  bottom-right: sprout
+  bottom-right: stack
 ---
 
 # Making work visible

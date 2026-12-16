@@ -4,7 +4,7 @@ title: Your talk title
 layout: cover
 author: Phanidhar
 ornaments:
-  bottom-right: sprout
+  bottom-right: stack
 ---
 
 # Your talk title
