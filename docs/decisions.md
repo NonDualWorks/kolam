@@ -67,3 +67,6 @@ Short records of choices that shape kolam. Newest last.
 
 ## 22. A separate wash for the mesh boundary
 **Dec 2026.** The mesh boundary is drawn see-through (hatched, 45% opacity), and kolam's pale mesh blue vanished into the paper at that opacity. Solid mesh parts need a light fill, so one colour can't do both. `diagram.mesh.wash` (`#7FB0DE`) is used only by the boundary; solid parts keep a light fill (`#C9DCEC`), and mesh text deepened to `#2B5D88`.
+
+## 23. Post first
+**Dec 2026.** The AD gained a Draft stage between Screenplay and Cinematography. The piece is written as a rich post first (figures, animations and punchlines placed while writing), and that post is the master copy: slides are cut from its passages, speaker notes are those passages adapted for speaking, and other destinations take what they can carry. Writing finds the gaps a slide can hide. A beat that a picture explains better than words still gets its sketch early, inside the Draft stage.

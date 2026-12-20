@@ -33,7 +33,7 @@ Slides use slidev-theme-kolam. Follow node_modules/slidev-theme-kolam/AUTHORING.
 - `components/`: KlMark, KlNote, KlBadge, KlKicker, KlPunchline, KlSketchBox, KlFigure, KlOrnament, KlMeta
 - `slide-top.vue`: draws the corner ornaments on every slide from the `ornaments` header
 - `setup/preparser.ts`: turns the `marks` header into highlights, underlines and circles
-- `skills/assistant-director/`: the assistant-director skill (assistant director): interview → outline → slide picker → wrap
+- `skills/assistant-director/`: the assistant-director skill (assistant director): interview → outline → post draft → slide picker → wrap
 - `bin/`: `kolam-timing` (speaking time from notes) and `kolam-skill` (installs the assistant-director skill into a talk repo)
 - `styles/`: fonts (bundled), base slide styles, slide-only blocks
 - `setup/shiki.ts`: Everforest code highlighting, light and dark

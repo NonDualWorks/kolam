@@ -4,6 +4,8 @@ Talks are usually recorded, read from the presenter view, and cut into clips in 
 
 ## Write them to be read aloud
 
+- **Start from the post.** Each slide's notes are its passage in the post, reworked for speaking: shorter sentences, no headings or links, `[pause]` where the post has a paragraph break before a landing. Same claims, same words where they work aloud.
+
 - **Every slide gets notes.** Even a punch slide: one line, or the line itself plus a beat of silence marked `[pause]`.
 - **The director's voice.** Use their phrasing from the raw thinking. Short sentences. Plain words. No "so basically", no filler they wouldn't say.
 - **Causal, not sloganeering.** Explain *why* in one beat, then move on.

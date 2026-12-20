@@ -243,14 +243,15 @@ A talk on why leaders' blanket advice to "leverage AI" for every problem doesn't
 
 ## The assistant director
 
-The assistant director ("the AD") is a skill that ships with kolam (`skills/assistant-director`). Start it by saying *"let's plan a talk"*, or in Claude Code with `/assistant-director`. You bring the story; it asks the questions and writes the slides.
+The assistant director ("the AD") is a skill that ships with kolam (`skills/assistant-director`). Start it by saying *"let's plan a talk"*, or in Claude Code with `/assistant-director`. You bring the story; it asks the questions, writes the post with you, and cuts the slides from it.
 
 | Stage | What it asks | What it writes |
 |---|---|---|
 | **Story** | What it's about, your raw thinking, the audience, the one take-away, live or recorded | `talk.md` brief |
 | **Screenplay** | Which shape (your Who · What · Where, sparkline, SCQA…), the sections, each section's landing line | `talk.md` outline, skeleton `slides.md` |
-| **Cinematography** | Deck title and ornaments once; then for each slide: layout, content, marks, extras, ornaments, notes | `slides.md` |
-| **Wrap** | Timing, taste check, missing figures, recording checklist | a short report |
+| **Draft** | Each beat in your words, and where a figure, animation or punchline goes | the post, the master copy |
+| **Cinematography** | Deck title and ornaments once; then each slide, cut from its passage in the post: layout, content, marks, extras, ornaments, notes | `slides.md` |
+| **Wrap** | Timing, taste check, post and slides in step, missing figures, recording checklist | a short report |
 
 Every choice comes as a short list to pick from. At any time say **back**, **change slide 3's layout to figure**, **review**, **outline**, **preview**, **timing** or **pause**.
 

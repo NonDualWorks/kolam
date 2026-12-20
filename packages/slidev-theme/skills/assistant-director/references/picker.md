@@ -1,4 +1,4 @@
-# Stage 3 · Cinematography: the slide picker
+# Stage 4 · Cinematography: the slide picker
 
 Goal: the director never has to remember a property or a value. You ask; they pick; you write the markdown.
 
@@ -43,7 +43,7 @@ Announce: **"Slide 4 of 16 · Section 1 · beat: the channel list."** Then:
 3. **Marks** (skip allowed). "Mark a word?" If yes: which word or phrase (free text), then *highlight · underline · circle*. Write them to the slide's `marks:` frontmatter, not inline.
 4. **Extras** (skip allowed), only those the layout supports: kicker, badge (*seedling · budding · evergreen*), handwritten `note` (statement), caption style.
 5. **Ornaments** (skip allowed). "Keep the corners as they are?" Options: *keep* · *change for this section onward* · *none from here*. Remember: a slide that sets `ornaments` replaces the whole set and it carries forward; punch, turn, figure and figure-note never show them.
-6. **Notes: the transcript** (required; see `notes.md`). Offer to draft from the brief and outline; the director edits or dictates.
+6. **Notes: the transcript** (required; see `notes.md`). Adapt them from this slide's passage in the post (its `<!-- slides: … -->` tag); the director edits or dictates. Content and figures come from the same passage: the slide carries the line, the notes carry the why.
 7. **Review in one breath**, then move on: "Slide 4: figure, channel list screenshot, caption *what people see today*, notes 85 words. Next?"
 
 Write each slide to `slides.md` as soon as it's answered. Mark the beat ✓ in the outline.

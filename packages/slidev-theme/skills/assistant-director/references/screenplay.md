@@ -50,4 +50,4 @@ Shape: Who · What · Where
 
 Then write a **skeleton** `slides.md`: deck headmatter plus one slide per beat with its layout and a `TODO` body, so `preview` already works.
 
-Read the outline back section by section and ask **"Shall we stage it?"** Update `## Progress` to `Stage 2 done · next: slides`.
+Read the outline back section by section and ask **"Shall we draft it?"** Update `## Progress` to `Stage 2 done · next: draft`.
