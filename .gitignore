@@ -4,3 +4,4 @@ dist-deck/
 .slidev/
 *.log
 # tokens/dist is committed on purpose so consumers don't need a build step
+packages/slidev-theme/dist/
