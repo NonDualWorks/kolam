@@ -19,7 +19,6 @@
     "layouts",
     "public",
     "setup",
-    "skills",
     "slide-top.vue",
     "styles",
     "uno.config.ts"
@@ -55,7 +54,6 @@
     }
   },
   "bin": {
-    "kolam-timing": "./bin/kolam-timing.mjs",
-    "kolam-skill": "./bin/kolam-skill.mjs"
+    "kolam-timing": "./bin/kolam-timing.mjs"
   }
 }

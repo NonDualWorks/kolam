@@ -243,7 +243,7 @@ A talk on why leaders' blanket advice to "leverage AI" for every problem doesn't
 
 ## The assistant director
 
-The assistant director ("the AD") is a skill that ships with kolam (`skills/assistant-director`). Start it by saying *"let's plan a talk"*, or in Claude Code with `/assistant-director`. You bring the story; it asks the questions, writes the post with you, and cuts the slides from it.
+The assistant director ("the AD") is a skill in its own repo, [assistant-director](https://github.com/NonDualWorks/assistant-director); a talk repo installs it with `npm install`. Start it by saying *"let's plan a talk"*, or in Claude Code with `/assistant-director`. You bring the story; it asks the questions, writes the post with you, and cuts the slides from it.
 
 | Stage | What it asks | What it writes |
 |---|---|---|

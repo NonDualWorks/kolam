@@ -70,3 +70,6 @@ Short records of choices that shape kolam. Newest last.
 
 ## 23. Post first
 **Dec 2026.** The AD gained a Draft stage between Screenplay and Cinematography. The piece is written as a rich post first (figures, animations and punchlines placed while writing), and that post is the master copy: slides are cut from its passages, speaker notes are those passages adapted for speaking, and other destinations take what they can carry. Writing finds the gaps a slide can hide. A beat that a picture explains better than words still gets its sketch early, inside the Draft stage.
+
+## 24. The assistant director moves out
+**Dec 2026.** The skill is a workflow, not part of the look, and it should serve any project (a personal post, a work deck) without dragging in one project's layout. It moved to its own repo, `NonDualWorks/assistant-director`, with an installer (`assistant-director`) that a talk's postinstall runs. Paths come from each project; kolam keeps the layouts, and the skill reads `INDEX.md` as its menu. A skill that drives one tool lives with that tool (pe-visual-kit's storyboard-artist).

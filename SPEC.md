@@ -72,11 +72,9 @@ Small named pieces that work anywhere.
 
 **Blog** (`packages/css/prose.css`): article (`.kl-prose`), post meta with growth badge and dates, margin notes, wide figures, callouts. The blog keeps its own templates (essay, note, garden index) in the blog repo; kolam supplies the styles.
 
-### 3.4 The assistant-director skill — `packages/slidev-theme/skills/assistant-director`
+### 3.4 The assistant-director skill: moved
 
-An agent skill that works with any harness that loads skills (and with any other agent through `AGENTS.md`). The director brings the story; the AD runs four stages: **Story** (intent interview), **Screenplay** (shape, sections, landings), **Cinematography** (the slide picker: every option offered as a choice, read from `INDEX.md`) and **Wrap** (timing, taste check, recording checklist). It keeps `talk.md` (brief, outline, progress) and writes `slides.md` as it goes, so any answer can be changed later. Speaker notes are written as the recording transcript. For recorded talks it keeps a 2–3 minute guideline between landings, shown by `kolam-timing`, never enforced.
-
-kolam is the only theme, so the AD never asks about themes or light/dark mode.
+The skill that builds talks with this theme now lives in its own repo, [assistant-director](https://github.com/NonDualWorks/assistant-director): Story, Screenplay, Draft (the post first), Cinematography, Wrap. It reads `INDEX.md` as its slide menu. kolam keeps the look; the skill is how you work, so it serves projects that aren't kolam's.
 
 ## 4. Platform outputs
 

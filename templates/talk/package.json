@@ -6,11 +6,12 @@
     "dev": "slidev",
     "build": "slidev build",
     "export": "slidev export",
-    "postinstall": "kolam-skill",
+    "postinstall": "assistant-director",
     "timing": "kolam-timing slides.md"
   },
   "dependencies": {
     "@slidev/cli": "^53.2.1",
+    "@nondualworks/assistant-director": "file:../../assistant-director",
     "@nondualworks/kolam-tokens": "file:../../kolam/packages/tokens",
     "@nondualworks/kolam-css": "file:../../kolam/packages/css",
     "slidev-theme-kolam": "file:../../kolam/packages/slidev-theme",

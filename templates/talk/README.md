@@ -3,7 +3,7 @@
 Copy this folder next to your kolam checkout to start a new talk.
 
 ```bash
-# expects ~/projects/kolam to exist
+# expects ~/projects/kolam and ~/projects/assistant-director to exist
 mkdir -p ~/projects/talks
 cp -r ~/projects/kolam/templates/talk ~/projects/talks/my-talk
 cd ~/projects/talks/my-talk
