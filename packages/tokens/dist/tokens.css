@@ -15,15 +15,15 @@
   --kl-amber-200: #f6e3bf; /** warm soft fill */
   --kl-amber-300: #f2d48a; /** highlighter stroke */
   --kl-amber-400: #e6b062; /** annotations on dark grounds */
-  --kl-amber-600: #a9671c; /** hand annotations (large text only on paper) */
+  --kl-amber-600: #8f5515; /** hand annotations; AA (4.5:1) on paper, surface and soft fills */
   --kl-amber-700: #7a4a12; /** amber text on amber-200 */
   --kl-night-100: #ece7dc; /** dark-mode text */
-  --kl-night-300: #a9a399; /** dark-mode muted text */
-  --kl-night-500: #2b3a31; /** dark-mode accent fill (the only green ground) */
-  --kl-night-600: #4a4640; /** dark-mode rules */
-  --kl-night-700: #322f2a; /** dark-mode neutral fill */
-  --kl-night-800: #252420; /** dark-mode raised surface */
-  --kl-night-900: #1c1b19; /** dark-mode ground (warm charcoal, the paper at night) */
+  --kl-night-300: #b4aea4; /** dark-mode muted text */
+  --kl-night-500: #33433a; /** dark-mode accent fill (the only green ground) */
+  --kl-night-600: #514c45; /** dark-mode rules */
+  --kl-night-700: #38352f; /** dark-mode neutral fill */
+  --kl-night-800: #2d2b28; /** dark-mode raised surface */
+  --kl-night-900: #242320; /** dark-mode ground (warm charcoal, the paper at night) */
   --kl-diagram-ink-strong: #2c3a34; /** heavier dark strokes and dark fills */
   --kl-diagram-muted: #6f7871; /** secondary text and captions (4.5:1 on paper) */
   --kl-diagram-app-stroke: #6b4e8c; /** plum: app-owned things */

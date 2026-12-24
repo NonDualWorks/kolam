@@ -3,7 +3,7 @@
   "stroke": {
     "ink": "#1f2d28",
     "accent": "#2f6b4f",
-    "annotate": "#a9671c",
+    "annotate": "#8f5515",
     "muted": "#5c665f"
   },
   "fill": {
@@ -14,7 +14,7 @@
   },
   "canvasBackground": "#f7f3ea",
   "darkMode": {
-    "canvasBackground": "#1c1b19",
+    "canvasBackground": "#242320",
     "stroke": "#ece7dc",
     "accent": "#8cc5a3",
     "annotate": "#e6b062"
@@ -50,7 +50,7 @@
       "stroke": "#8b938c"
     },
     "warm": {
-      "stroke": "#a9671c",
+      "stroke": "#8f5515",
       "bg": "#f6e3bf",
       "soft": "#fbf1de"
     },
@@ -58,7 +58,7 @@
       "bg": "#f4e6e0"
     },
     "pending": {
-      "stroke": "#a9671c",
+      "stroke": "#8f5515",
       "bg": "#f2d48a"
     },
     "passed": {

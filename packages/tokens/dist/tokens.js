@@ -338,14 +338,16 @@ export default {
         },
         600: {
           key: "{color.palette.amber.600}",
-          $value: "#a9671c",
-          $description: "hand annotations (large text only on paper)",
+          $value: "#8f5515",
+          $description:
+            "hand annotations; AA (4.5:1) on paper, surface and soft fills",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#A9671C",
-            $description: "hand annotations (large text only on paper)",
+            $value: "#8F5515",
+            $description:
+              "hand annotations; AA (4.5:1) on paper, surface and soft fills",
             $type: "color",
             key: "{color.palette.amber.600}",
           },
@@ -406,13 +408,13 @@ export default {
         },
         300: {
           key: "{color.palette.night.300}",
-          $value: "#a9a399",
+          $value: "#b4aea4",
           $description: "dark-mode muted text",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#A9A399",
+            $value: "#B4AEA4",
             $description: "dark-mode muted text",
             $type: "color",
             key: "{color.palette.night.300}",
@@ -428,13 +430,13 @@ export default {
         },
         500: {
           key: "{color.palette.night.500}",
-          $value: "#2b3a31",
+          $value: "#33433a",
           $description: "dark-mode accent fill (the only green ground)",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#2B3A31",
+            $value: "#33433A",
             $description: "dark-mode accent fill (the only green ground)",
             $type: "color",
             key: "{color.palette.night.500}",
@@ -450,13 +452,13 @@ export default {
         },
         600: {
           key: "{color.palette.night.600}",
-          $value: "#4a4640",
+          $value: "#514c45",
           $description: "dark-mode rules",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#4A4640",
+            $value: "#514C45",
             $description: "dark-mode rules",
             $type: "color",
             key: "{color.palette.night.600}",
@@ -472,13 +474,13 @@ export default {
         },
         700: {
           key: "{color.palette.night.700}",
-          $value: "#322f2a",
+          $value: "#38352f",
           $description: "dark-mode neutral fill",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#322F2A",
+            $value: "#38352F",
             $description: "dark-mode neutral fill",
             $type: "color",
             key: "{color.palette.night.700}",
@@ -494,13 +496,13 @@ export default {
         },
         800: {
           key: "{color.palette.night.800}",
-          $value: "#252420",
+          $value: "#2d2b28",
           $description: "dark-mode raised surface",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#252420",
+            $value: "#2D2B28",
             $description: "dark-mode raised surface",
             $type: "color",
             key: "{color.palette.night.800}",
@@ -516,13 +518,13 @@ export default {
         },
         900: {
           key: "{color.palette.night.900}",
-          $value: "#1c1b19",
+          $value: "#242320",
           $description: "dark-mode ground (warm charcoal, the paper at night)",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#1C1B19",
+            $value: "#242320",
             $description:
               "dark-mode ground (warm charcoal, the paper at night)",
             $type: "color",
@@ -734,7 +736,7 @@ export default {
       },
       annotate: {
         key: "{color.role.annotate}",
-        $value: "#a9671c",
+        $value: "#8f5515",
         $description: "handwritten notes",
         filePath: "src/tokens.json",
         isSource: true,
@@ -1222,7 +1224,7 @@ export default {
       warm: {
         stroke: {
           key: "{color.diagram.warm.stroke}",
-          $value: "#a9671c",
+          $value: "#8f5515",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
@@ -1308,7 +1310,7 @@ export default {
       pending: {
         stroke: {
           key: "{color.diagram.pending.stroke}",
-          $value: "#a9671c",
+          $value: "#8f5515",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
