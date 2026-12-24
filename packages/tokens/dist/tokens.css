@@ -18,10 +18,12 @@
   --kl-amber-600: #a9671c; /** hand annotations (large text only on paper) */
   --kl-amber-700: #7a4a12; /** amber text on amber-200 */
   --kl-night-100: #ece7dc; /** dark-mode text */
-  --kl-night-300: #a8b2aa; /** dark-mode muted text */
-  --kl-night-700: #2a4136; /** dark-mode soft fill */
-  --kl-night-800: #1b2a24; /** dark-mode raised surface */
-  --kl-night-900: #14201b; /** dark-mode ground (forest at night) */
+  --kl-night-300: #a9a399; /** dark-mode muted text */
+  --kl-night-500: #2b3a31; /** dark-mode accent fill (the only green ground) */
+  --kl-night-600: #4a4640; /** dark-mode rules */
+  --kl-night-700: #322f2a; /** dark-mode neutral fill */
+  --kl-night-800: #252420; /** dark-mode raised surface */
+  --kl-night-900: #1c1b19; /** dark-mode ground (warm charcoal, the paper at night) */
   --kl-diagram-ink-strong: #2c3a34; /** heavier dark strokes and dark fills */
   --kl-diagram-muted: #6f7871; /** secondary text and captions (4.5:1 on paper) */
   --kl-diagram-app-stroke: #6b4e8c; /** plum: app-owned things */
@@ -119,11 +121,11 @@ html.dark, [data-theme="dark"] {
   --kl-well: var(--kl-night-800);
   --kl-text: var(--kl-night-100);
   --kl-text-muted: var(--kl-night-300);
-  --kl-rule: var(--kl-ink-600);
+  --kl-rule: var(--kl-night-600);
   --kl-stroke: var(--kl-night-100);
   --kl-accent: var(--kl-green-300);
   --kl-accent-strong: var(--kl-green-200);
-  --kl-accent-soft: var(--kl-night-700);
+  --kl-accent-soft: var(--kl-night-500);
   --kl-annotate: var(--kl-amber-400);
   --kl-warm-text: var(--kl-amber-400);
 }

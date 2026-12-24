@@ -73,3 +73,6 @@ Short records of choices that shape kolam. Newest last.
 
 ## 24. The assistant director moves out
 **Dec 2026.** The skill is a workflow, not part of the look, and it should serve any project (a personal post, a work deck) without dragging in one project's layout. It moved to its own repo, `NonDualWorks/assistant-director`, with an installer (`assistant-director`) that a talk's postinstall runs. Paths come from each project; kolam keeps the layouts, and the skill reads `INDEX.md` as its menu. A skill that drives one tool lives with that tool (pe-visual-kit's storyboard-artist).
+
+## 25. Dark mode is charcoal, not forest
+**Dec 2026.** On the site, the old dark ground (forest green near-black, with green panels and green accents) read as green on green over a long post. Dark mode is now a warm charcoal, the paper at night: ground `night.900` #1C1B19, surface `night.800`, neutral fill `night.700`, rules `night.600`. Green stays only where it means something: the accent, and `accent-soft` (`night.500`, a muted green) for the green boxes such as self-service. Pure black was ruled out: harsh for long reading. Slides follow, since they share the tokens.

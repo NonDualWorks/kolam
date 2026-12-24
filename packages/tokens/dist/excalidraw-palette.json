@@ -14,7 +14,7 @@
   },
   "canvasBackground": "#f7f3ea",
   "darkMode": {
-    "canvasBackground": "#14201b",
+    "canvasBackground": "#1c1b19",
     "stroke": "#ece7dc",
     "accent": "#8cc5a3",
     "annotate": "#e6b062"
