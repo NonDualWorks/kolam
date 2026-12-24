@@ -1,10 +1,10 @@
 :root {
-  --kl-paper-50: #fcfaf5; /** raised paper: cards, figure frames */
-  --kl-paper-100: #f7f3ea; /** base paper: page and slide background */
-  --kl-paper-200: #efe9dc; /** sunk paper: code blocks, wells */
+  --kl-paper-50: #fdfcfa; /** raised paper: cards, figure frames */
+  --kl-paper-100: #f6f5f1; /** base paper: page and slide background */
+  --kl-paper-200: #eeece6; /** sunk paper: code blocks, wells */
   --kl-ink-400: #8b938c; /** faint: rules, disabled, decoration only */
-  --kl-ink-600: #5c665f; /** muted text (4.9:1 on paper-100) */
-  --kl-ink-900: #1f2d28; /** primary text and sketch strokes */
+  --kl-ink-600: #66635b; /** muted text (4.9:1 on paper-100) */
+  --kl-ink-900: #33322f; /** primary text and sketch strokes */
   --kl-green-100: #edf2ea;
   --kl-green-200: #dce6d9; /** sage: soft fills, badges, cluster areas */
   --kl-green-300: #8cc5a3; /** accent on dark grounds */
@@ -16,13 +16,13 @@
   --kl-amber-400: #e6b062; /** annotations on dark grounds */
   --kl-amber-600: #8f5515; /** hand annotations; AA (4.5:1) on paper, surface and soft fills */
   --kl-amber-700: #7a4a12; /** amber text on amber-200 */
-  --kl-night-100: #ece7dc; /** dark-mode text */
+  --kl-night-100: #d6d3cc; /** dark-mode text */
   --kl-night-300: #b4aea4; /** dark-mode muted text */
   --kl-night-500: #33433a; /** dark-mode accent fill (the only green ground) */
   --kl-night-600: #514c45; /** dark-mode rules */
   --kl-night-700: #38352f; /** dark-mode neutral fill */
-  --kl-night-800: #2d2b28; /** dark-mode raised surface */
-  --kl-night-900: #242320; /** dark-mode ground (warm charcoal, the paper at night) */
+  --kl-night-800: #24221f; /** dark-mode raised surface */
+  --kl-night-900: #1c1b18; /** dark-mode ground (warm charcoal, the paper at night) */
   --kl-diagram-ink-strong: #2c3a34; /** heavier dark strokes and dark fills */
   --kl-diagram-muted: #6f7871; /** secondary text and captions (4.5:1 on paper) */
   --kl-diagram-app-stroke: #6b4e8c; /** plum: app-owned things */

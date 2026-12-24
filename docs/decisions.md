@@ -83,3 +83,6 @@ Short records of choices that shape kolam. Newest last.
 
 ## 27. Two colour roles: accent and point
 **Dec 2026.** On the site, links went brick while the figures' slices and punchline underlines needed to stay green, so one accent couldn't carry both jobs. kolam gained `point`, `point-strong` and `point-soft`: "this is the point" (the slice, the platform band, a punchline underline). `accent` stays "you can act on this" (links, focus, search). In kolam both are leaf green, so slides look the same; a surface can retune one without the other, as the site does with a brick accent. Never swap the two.
+
+## 28. Stone paper and soft ink
+**Dec 2026.** The site settled its look over long reads (after studying Maggie Appleton's garden for its style, not its pixels): a neutral stone paper instead of a yellow cream, a soft warm charcoal instead of near-black green ink, and in dark mode a deeper charcoal ground with softer text. Those values move into kolam's palette, so slides and the site share one paper and one ink: `paper` 50/100/200 #FDFCFA / #F6F5F1 / #EEECE6, `ink` 900/600 #33322F / #66635B, `night` 900/800/100 #1C1B18 / #24221F / #D6D3CC. Accent and point stay leaf green in kolam (decision 27), so slides keep their green; the site alone retunes accent to brick. Fonts are unchanged.

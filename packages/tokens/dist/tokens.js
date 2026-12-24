@@ -8,13 +8,13 @@ export default {
       paper: {
         50: {
           key: "{color.palette.paper.50}",
-          $value: "#fcfaf5",
+          $value: "#fdfcfa",
           $description: "raised paper: cards, figure frames",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#FCFAF5",
+            $value: "#FDFCFA",
             $description: "raised paper: cards, figure frames",
             $type: "color",
             key: "{color.palette.paper.50}",
@@ -30,13 +30,13 @@ export default {
         },
         100: {
           key: "{color.palette.paper.100}",
-          $value: "#f7f3ea",
+          $value: "#f6f5f1",
           $description: "base paper: page and slide background",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#F7F3EA",
+            $value: "#F6F5F1",
             $description: "base paper: page and slide background",
             $type: "color",
             key: "{color.palette.paper.100}",
@@ -52,13 +52,13 @@ export default {
         },
         200: {
           key: "{color.palette.paper.200}",
-          $value: "#efe9dc",
+          $value: "#eeece6",
           $description: "sunk paper: code blocks, wells",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#EFE9DC",
+            $value: "#EEECE6",
             $description: "sunk paper: code blocks, wells",
             $type: "color",
             key: "{color.palette.paper.200}",
@@ -98,13 +98,13 @@ export default {
         },
         600: {
           key: "{color.palette.ink.600}",
-          $value: "#5c665f",
+          $value: "#66635b",
           $description: "muted text (4.9:1 on paper-100)",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#5C665F",
+            $value: "#66635B",
             $description: "muted text (4.9:1 on paper-100)",
             $type: "color",
             key: "{color.palette.ink.600}",
@@ -120,13 +120,13 @@ export default {
         },
         900: {
           key: "{color.palette.ink.900}",
-          $value: "#1f2d28",
+          $value: "#33322f",
           $description: "primary text and sketch strokes",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#1F2D28",
+            $value: "#33322F",
             $description: "primary text and sketch strokes",
             $type: "color",
             key: "{color.palette.ink.900}",
@@ -386,13 +386,13 @@ export default {
       night: {
         100: {
           key: "{color.palette.night.100}",
-          $value: "#ece7dc",
+          $value: "#d6d3cc",
           $description: "dark-mode text",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#ECE7DC",
+            $value: "#D6D3CC",
             $description: "dark-mode text",
             $type: "color",
             key: "{color.palette.night.100}",
@@ -496,13 +496,13 @@ export default {
         },
         800: {
           key: "{color.palette.night.800}",
-          $value: "#2d2b28",
+          $value: "#24221f",
           $description: "dark-mode raised surface",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#2D2B28",
+            $value: "#24221F",
             $description: "dark-mode raised surface",
             $type: "color",
             key: "{color.palette.night.800}",
@@ -518,13 +518,13 @@ export default {
         },
         900: {
           key: "{color.palette.night.900}",
-          $value: "#242320",
+          $value: "#1c1b18",
           $description: "dark-mode ground (warm charcoal, the paper at night)",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
           original: {
-            $value: "#242320",
+            $value: "#1C1B18",
             $description:
               "dark-mode ground (warm charcoal, the paper at night)",
             $type: "color",
@@ -544,7 +544,7 @@ export default {
     role: {
       bg: {
         key: "{color.role.bg}",
-        $value: "#f7f3ea",
+        $value: "#f6f5f1",
         filePath: "src/tokens.json",
         isSource: true,
         $type: "color",
@@ -563,7 +563,7 @@ export default {
       },
       surface: {
         key: "{color.role.surface}",
-        $value: "#fcfaf5",
+        $value: "#fdfcfa",
         filePath: "src/tokens.json",
         isSource: true,
         $type: "color",
@@ -582,7 +582,7 @@ export default {
       },
       well: {
         key: "{color.role.well}",
-        $value: "#efe9dc",
+        $value: "#eeece6",
         filePath: "src/tokens.json",
         isSource: true,
         $type: "color",
@@ -601,7 +601,7 @@ export default {
       },
       text: {
         key: "{color.role.text}",
-        $value: "#1f2d28",
+        $value: "#33322f",
         filePath: "src/tokens.json",
         isSource: true,
         $type: "color",
@@ -620,7 +620,7 @@ export default {
       },
       "text-muted": {
         key: "{color.role.text-muted}",
-        $value: "#5c665f",
+        $value: "#66635b",
         filePath: "src/tokens.json",
         isSource: true,
         $type: "color",
@@ -658,7 +658,7 @@ export default {
       },
       stroke: {
         key: "{color.role.stroke}",
-        $value: "#1f2d28",
+        $value: "#33322f",
         $description: "diagram and sketch outlines",
         filePath: "src/tokens.json",
         isSource: true,
@@ -879,7 +879,7 @@ export default {
     diagram: {
       ink: {
         key: "{color.diagram.ink}",
-        $value: "#1f2d28",
+        $value: "#33322f",
         $description: "default stroke and text",
         filePath: "src/tokens.json",
         isSource: true,
@@ -942,7 +942,7 @@ export default {
       },
       surface: {
         key: "{color.diagram.surface}",
-        $value: "#fcfaf5",
+        $value: "#fdfcfa",
         $description: "in place of white fills",
         filePath: "src/tokens.json",
         isSource: true,
@@ -963,7 +963,7 @@ export default {
       },
       canvas: {
         key: "{color.diagram.canvas}",
-        $value: "#f7f3ea",
+        $value: "#f6f5f1",
         $description: "drawing canvas while authoring; not exported",
         filePath: "src/tokens.json",
         isSource: true,
@@ -1201,7 +1201,7 @@ export default {
       neutral: {
         stroke: {
           key: "{color.diagram.neutral.stroke}",
-          $value: "#5c665f",
+          $value: "#66635b",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
@@ -1221,7 +1221,7 @@ export default {
         },
         bg: {
           key: "{color.diagram.neutral.bg}",
-          $value: "#efe9dc",
+          $value: "#eeece6",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",
@@ -1241,7 +1241,7 @@ export default {
         },
         light: {
           key: "{color.diagram.neutral.light}",
-          $value: "#fcfaf5",
+          $value: "#fdfcfa",
           filePath: "src/tokens.json",
           isSource: true,
           $type: "color",

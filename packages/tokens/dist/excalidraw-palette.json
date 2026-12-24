@@ -1,30 +1,30 @@
 {
   "$description": "Set these as custom colours in Excalidraw so diagrams match kolam. Export SVG with background OFF; the theme supplies the paper.",
   "stroke": {
-    "ink": "#1f2d28",
+    "ink": "#33322f",
     "accent": "#2f6b4f",
     "annotate": "#8f5515",
-    "muted": "#5c665f"
+    "muted": "#66635b"
   },
   "fill": {
     "sage": "#dce6d9",
     "warm": "#f6e3bf",
-    "raised": "#fcfaf5",
+    "raised": "#fdfcfa",
     "highlight": "#f2d48a"
   },
-  "canvasBackground": "#f7f3ea",
+  "canvasBackground": "#f6f5f1",
   "darkMode": {
-    "canvasBackground": "#242320",
-    "stroke": "#ece7dc",
+    "canvasBackground": "#1c1b18",
+    "stroke": "#d6d3cc",
     "accent": "#8cc5a3",
     "annotate": "#e6b062"
   },
   "diagram": {
-    "ink": "#1f2d28",
+    "ink": "#33322f",
     "ink-strong": "#2c3a34",
     "muted": "#6f7871",
-    "surface": "#fcfaf5",
-    "canvas": "#f7f3ea",
+    "surface": "#fdfcfa",
+    "canvas": "#f6f5f1",
     "platform": {
       "stroke": "#2f6b4f",
       "bg": "#dce6d9",
@@ -42,9 +42,9 @@
       "wash": "#7fb0de"
     },
     "neutral": {
-      "stroke": "#5c665f",
-      "bg": "#efe9dc",
-      "light": "#fcfaf5"
+      "stroke": "#66635b",
+      "bg": "#eeece6",
+      "light": "#fdfcfa"
     },
     "frame": {
       "stroke": "#8b938c"
