@@ -78,7 +78,7 @@ await writeFile(dist + 'tokens.css', header + lightCss + '\n' + darkCss);
 
 // ---- UnoCSS theme: utilities resolve to CSS variables, so light/dark switch for free ----
 const v = (n) => `var(--kl-${n})`;
-const roles = ['bg', 'surface', 'well', 'text', 'text-muted', 'rule', 'stroke', 'accent', 'accent-strong', 'accent-soft', 'annotate', 'highlight', 'warm-soft', 'warm-text'];
+const roles = ['bg', 'surface', 'well', 'text', 'text-muted', 'rule', 'stroke', 'accent', 'accent-strong', 'accent-soft', 'point', 'point-strong', 'point-soft', 'annotate', 'highlight', 'warm-soft', 'warm-text'];
 const uno = {
   colors: {
     tr: Object.fromEntries(roles.map((r) => [r, v(r)])),

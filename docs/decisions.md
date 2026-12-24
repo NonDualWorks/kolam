@@ -80,3 +80,6 @@ Short records of choices that shape kolam. Newest last.
 
 ## 26. Annotations pass contrast at small sizes
 **Dec 2026.** The site's contrast check flagged amber annotations (`amber.600` #A9671C) on paper and soft fills at 3.5 to 4.3:1. They're used at note size, not only large, so `amber.600` is now #8F5515 (4.7:1 or better on paper, surface and soft fills). Dark-mode muted text moved to #B4AEA4 to pass on the green fill.
+
+## 27. Two colour roles: accent and point
+**Dec 2026.** On the site, links went brick while the figures' slices and punchline underlines needed to stay green, so one accent couldn't carry both jobs. kolam gained `point`, `point-strong` and `point-soft`: "this is the point" (the slice, the platform band, a punchline underline). `accent` stays "you can act on this" (links, focus, search). In kolam both are leaf green, so slides look the same; a surface can retune one without the other, as the site does with a brick accent. Never swap the two.

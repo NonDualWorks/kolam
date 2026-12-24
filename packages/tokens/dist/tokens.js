@@ -734,6 +734,67 @@ export default {
         },
         path: ["color", "role", "accent-soft"],
       },
+      point: {
+        key: "{color.role.point}",
+        $value: "#2f6b4f",
+        $description:
+          "this is the point: the slice in a figure, the platform band, a punchline underline. accent is for what you act on",
+        filePath: "src/tokens.json",
+        isSource: true,
+        $type: "color",
+        original: {
+          $value: "{color.palette.green.600}",
+          $description:
+            "this is the point: the slice in a figure, the platform band, a punchline underline. accent is for what you act on",
+          $type: "color",
+          key: "{color.role.point}",
+        },
+        name: "ColorRolePoint",
+        attributes: {
+          category: "color",
+          type: "role",
+          item: "point",
+        },
+        path: ["color", "role", "point"],
+      },
+      "point-strong": {
+        key: "{color.role.point-strong}",
+        $value: "#1f4a37",
+        filePath: "src/tokens.json",
+        isSource: true,
+        $type: "color",
+        original: {
+          $value: "{color.palette.green.800}",
+          $type: "color",
+          key: "{color.role.point-strong}",
+        },
+        name: "ColorRolePointStrong",
+        attributes: {
+          category: "color",
+          type: "role",
+          item: "point-strong",
+        },
+        path: ["color", "role", "point-strong"],
+      },
+      "point-soft": {
+        key: "{color.role.point-soft}",
+        $value: "#dce6d9",
+        filePath: "src/tokens.json",
+        isSource: true,
+        $type: "color",
+        original: {
+          $value: "{color.palette.green.200}",
+          $type: "color",
+          key: "{color.role.point-soft}",
+        },
+        name: "ColorRolePointSoft",
+        attributes: {
+          category: "color",
+          type: "role",
+          item: "point-soft",
+        },
+        path: ["color", "role", "point-soft"],
+      },
       annotate: {
         key: "{color.role.annotate}",
         $value: "#8f5515",

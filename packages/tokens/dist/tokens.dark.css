@@ -11,6 +11,9 @@ html.dark, [data-theme="dark"] {
   --kl-accent: var(--kl-green-300);
   --kl-accent-strong: var(--kl-green-200);
   --kl-accent-soft: var(--kl-night-500);
+  --kl-point: var(--kl-green-300); /** this is the point: the slice in a figure, the platform band, a punchline underline. accent is for what you act on */
+  --kl-point-strong: var(--kl-green-200);
+  --kl-point-soft: var(--kl-night-500);
   --kl-annotate: var(--kl-amber-400);
   --kl-warm-text: var(--kl-amber-400);
 }
