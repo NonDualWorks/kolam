@@ -1,4 +1,5 @@
 html.dark, [data-theme="dark"] {
+  --kl-point-mark: #2c3b32; /** highlighter swipe behind a term the point is about (a coined word in a title); text over it keeps full contrast */
   --kl-highlight: #5e4a1e;
   --kl-warm-soft: #3a2e17;
   --kl-bg: var(--kl-night-900);

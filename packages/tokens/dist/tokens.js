@@ -795,6 +795,29 @@ export default {
         },
         path: ["color", "role", "point-soft"],
       },
+      "point-mark": {
+        key: "{color.role.point-mark}",
+        $value: "#c3dcc6",
+        $description:
+          "highlighter swipe behind a term the point is about (a coined word in a title); text over it keeps full contrast",
+        filePath: "src/tokens.json",
+        isSource: true,
+        $type: "color",
+        original: {
+          $value: "#C3DCC6",
+          $description:
+            "highlighter swipe behind a term the point is about (a coined word in a title); text over it keeps full contrast",
+          $type: "color",
+          key: "{color.role.point-mark}",
+        },
+        name: "ColorRolePointMark",
+        attributes: {
+          category: "color",
+          type: "role",
+          item: "point-mark",
+        },
+        path: ["color", "role", "point-mark"],
+      },
       annotate: {
         key: "{color.role.annotate}",
         $value: "#8f5515",

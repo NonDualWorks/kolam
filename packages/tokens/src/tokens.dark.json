@@ -43,6 +43,10 @@
       "point-soft": {
         "$value": "{color.palette.night.500}"
       },
+      "point-mark": {
+        "$value": "#2C3B32",
+        "$description": "highlighter swipe behind a term the point is about (a coined word in a title); text over it keeps full contrast"
+      },
       "annotate": {
         "$value": "{color.palette.amber.400}"
       },
